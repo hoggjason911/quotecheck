@@ -1,0 +1,191 @@
+{
+ "note": "6 layers, same data. The random start used a larger step size (0.0002 against 0.00003) and was stopped after 1,280 of 5,125 steps. 'calibrate' is accuracy on 1,000 generated claims.",
+ "random start": [
+  {
+   "step": 640,
+   "of": 5125,
+   "loss": 0.6969,
+   "minutes": 11.2,
+   "calibrate": 0.5,
+   "handwritten": 0.5
+  },
+  {
+   "step": 1280,
+   "of": 5125,
+   "loss": 0.6945,
+   "minutes": 20.7,
+   "calibrate": 0.5,
+   "handwritten": 0.5
+  }
+ ],
+ "pretrained start": [
+  {
+   "step": 256,
+   "of": 5125,
+   "loss": 0.6911,
+   "minutes": 4.1,
+   "calibrate": 0.531,
+   "handwritten": 0.4788
+  },
+  {
+   "step": 512,
+   "of": 5125,
+   "loss": 0.6161,
+   "minutes": 8.6,
+   "calibrate": 0.69,
+   "handwritten": 0.5127
+  },
+  {
+   "step": 768,
+   "of": 5125,
+   "loss": 0.5508,
+   "minutes": 12.9,
+   "calibrate": 0.746,
+   "handwritten": 0.5466
+  },
+  {
+   "step": 1024,
+   "of": 5125,
+   "loss": 0.5057,
+   "minutes": 18.3,
+   "calibrate": 0.773,
+   "handwritten": 0.572
+  },
+  {
+   "step": 1280,
+   "of": 5125,
+   "loss": 0.4734,
+   "minutes": 23.2,
+   "calibrate": 0.791,
+   "handwritten": 0.589
+  },
+  {
+   "step": 1536,
+   "of": 5125,
+   "loss": 0.4605,
+   "minutes": 27.5,
+   "calibrate": 0.836,
+   "handwritten": 0.6102
+  },
+  {
+   "step": 1792,
+   "of": 5125,
+   "loss": 0.4412,
+   "minutes": 32.0,
+   "calibrate": 0.854,
+   "handwritten": 0.6314
+  },
+  {
+   "step": 2048,
+   "of": 5125,
+   "loss": 0.4204,
+   "minutes": 36.3,
+   "calibrate": 0.876,
+   "handwritten": 0.6441
+  },
+  {
+   "step": 2304,
+   "of": 5125,
+   "loss": 0.387,
+   "minutes": 40.6,
+   "calibrate": 0.869,
+   "handwritten": 0.6653
+  },
+  {
+   "step": 2560,
+   "of": 5125,
+   "loss": 0.3795,
+   "minutes": 44.8,
+   "calibrate": 0.869,
+   "handwritten": 0.6949
+  },
+  {
+   "step": 2816,
+   "of": 5125,
+   "loss": 0.3893,
+   "minutes": 48.9,
+   "calibrate": 0.879,
+   "handwritten": 0.7076
+  },
+  {
+   "step": 3072,
+   "of": 5125,
+   "loss": 0.3934,
+   "minutes": 53.8,
+   "calibrate": 0.892,
+   "handwritten": 0.7203
+  },
+  {
+   "step": 3328,
+   "of": 5125,
+   "loss": 0.3768,
+   "minutes": 59.2,
+   "calibrate": 0.907,
+   "handwritten": 0.7288
+  },
+  {
+   "step": 3584,
+   "of": 5125,
+   "loss": 0.3554,
+   "minutes": 63.8,
+   "calibrate": 0.893,
+   "handwritten": 0.7288
+  },
+  {
+   "step": 3840,
+   "of": 5125,
+   "loss": 0.3535,
+   "minutes": 68.1,
+   "calibrate": 0.913,
+   "handwritten": 0.7076
+  },
+  {
+   "step": 4096,
+   "of": 5125,
+   "loss": 0.358,
+   "minutes": 71.8,
+   "calibrate": 0.917,
+   "handwritten": 0.7203
+  },
+  {
+   "step": 4352,
+   "of": 5125,
+   "loss": 0.3492,
+   "minutes": 75.2,
+   "calibrate": 0.925,
+   "handwritten": 0.7373
+  },
+  {
+   "step": 4608,
+   "of": 5125,
+   "loss": 0.3357,
+   "minutes": 79.2,
+   "calibrate": 0.931,
+   "handwritten": 0.7373
+  },
+  {
+   "step": 4864,
+   "of": 5125,
+   "loss": 0.3339,
+   "minutes": 83.5,
+   "calibrate": 0.932,
+   "handwritten": 0.7246
+  },
+  {
+   "step": 5120,
+   "of": 5125,
+   "loss": 0.3198,
+   "minutes": 87.7,
+   "calibrate": 0.934,
+   "handwritten": 0.7246
+  },
+  {
+   "step": 5125,
+   "of": 5125,
+   "loss": 0.317,
+   "minutes": 87.9,
+   "calibrate": 0.936,
+   "handwritten": 0.7246
+  }
+ ]
+}

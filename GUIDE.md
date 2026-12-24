@@ -43,7 +43,7 @@ The network starts from RoBERTa, which was trained to fill in blanked-out words 
 
 **Fine-tuning** then nudges the same weights towards one task, with a small step size (0.00003) so the old knowledge survives.
 
-GUIDE_SCRATCH
+To see what that's worth, the same network was started from random numbers. After 40,960 examples it was still guessing at 50%, when the pretrained one had reached 79%. It had to learn English before it could learn the job.
 
 The first networks here used 6 of RoBERTa's 12 layers, which trains twice as fast. The final one uses all 12.
 

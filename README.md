@@ -39,7 +39,9 @@ Accuracy depends on where the line is drawn. Ranking doesn't: given one true and
 | 6 layers, generated claims only | 90.8% | 66.5% | 63.9% |
 | 6 layers, plus 84,000 claims people wrote | 92.4% | 72.5% | 66.9% |
 | 12 layers, plus 360 natural claims about company reports | 92.5% | 78.0% | 67.4% |
-SCRATCH
+
+Pretraining matters most of all. The 6-layer network was also started from random numbers and shown the same first 40,960 examples. It was still at 50.0% on generated claims, a coin toss, when the pretrained one had reached 79.1%. That run was stopped a quarter of the way through, so it may have got going later.
+
 On the sealed exam these steps are too close together to rank. On the practice exam the climb is clear.
 
 ### An acceptance line, and where its promise breaks
