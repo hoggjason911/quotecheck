@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.pytest_cache/
+runs/
+sources/
+*.log
+data/train.jsonl
+data/human.jsonl

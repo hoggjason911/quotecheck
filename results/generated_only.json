@@ -1,0 +1,2554 @@
+{
+ "lines": {
+  "0.1": -0.2197265625,
+  "0.05": 2.015625,
+  "0.02": 4.03125
+ },
+ "calibration_false_claims": 1000,
+ "exams": {
+  "test": {
+   "numbers rule": {
+    "cases": 4000,
+    "accuracy": 0.569,
+    "range95": [
+     0.553,
+     0.584
+    ],
+    "true_claims_accepted": [
+     2000,
+     2000
+    ],
+    "false_claims_caught": [
+     276,
+     2000
+    ],
+    "right_by_kind": {
+     "metric": [
+      542,
+      1084
+     ],
+     "wording": [
+      328,
+      656
+     ],
+     "period": [
+      270,
+      516
+     ],
+     "direction": [
+      287,
+      516
+     ],
+     "role": [
+      263,
+      492
+     ],
+     "number": [
+      438,
+      440
+     ],
+     "scale": [
+      124,
+      248
+     ],
+     "forecast": [
+      24,
+      48
+     ]
+    }
+   },
+   "word overlap (best line for this exam)": {
+    "cases": 4000,
+    "accuracy": 0.55,
+    "range95": [
+     0.534,
+     0.566
+    ],
+    "true_claims_accepted": [
+     1386,
+     2000
+    ],
+    "false_claims_caught": [
+     814,
+     2000
+    ],
+    "right_by_kind": {
+     "metric": [
+      656,
+      1084
+     ],
+     "wording": [
+      330,
+      656
+     ],
+     "period": [
+      262,
+      516
+     ],
+     "direction": [
+      262,
+      516
+     ],
+     "role": [
+      250,
+      492
+     ],
+     "number": [
+      272,
+      440
+     ],
+     "scale": [
+      144,
+      248
+     ],
+     "forecast": [
+      24,
+      48
+     ]
+    }
+   },
+   "model": {
+    "cases": 4000,
+    "accuracy": 0.935,
+    "range95": [
+     0.927,
+     0.942
+    ],
+    "true_claims_accepted": [
+     1898,
+     2000
+    ],
+    "false_claims_caught": [
+     1842,
+     2000
+    ],
+    "right_by_kind": {
+     "metric": [
+      1018,
+      1084
+     ],
+     "wording": [
+      647,
+      656
+     ],
+     "period": [
+      467,
+      516
+     ],
+     "direction": [
+      498,
+      516
+     ],
+     "role": [
+      413,
+      492
+     ],
+     "number": [
+      415,
+      440
+     ],
+     "scale": [
+      237,
+      248
+     ],
+     "forecast": [
+      45,
+      48
+     ]
+    }
+   },
+   "numbers rule and model": {
+    "cases": 4000,
+    "accuracy": 0.9387,
+    "range95": [
+     0.931,
+     0.946
+    ],
+    "true_claims_accepted": [
+     1898,
+     2000
+    ],
+    "false_claims_caught": [
+     1857,
+     2000
+    ],
+    "right_by_kind": {
+     "metric": [
+      1018,
+      1084
+     ],
+     "wording": [
+      647,
+      656
+     ],
+     "period": [
+      467,
+      516
+     ],
+     "direction": [
+      498,
+      516
+     ],
+     "role": [
+      413,
+      492
+     ],
+     "number": [
+      430,
+      440
+     ],
+     "scale": [
+      237,
+      248
+     ],
+     "forecast": [
+      45,
+      48
+     ]
+    }
+   },
+   "promise of 10%": {
+    "false_accepted": [
+     164,
+     2000
+    ],
+    "rate": 0.082,
+    "could_be_up_to": 0.0928,
+    "true_accepted": [
+     1908,
+     2000
+    ]
+   },
+   "promise of 5%": {
+    "false_accepted": [
+     86,
+     2000
+    ],
+    "rate": 0.043,
+    "could_be_up_to": 0.0512,
+    "true_accepted": [
+     1727,
+     2000
+    ]
+   },
+   "promise of 2%": {
+    "false_accepted": [
+     28,
+     2000
+    ],
+    "rate": 0.014,
+    "could_be_up_to": 0.0191,
+    "true_accepted": [
+     1241,
+     2000
+    ]
+   },
+   "wrong": [
+    {
+     "claim": "in 2008, packaging products revenue was $1.7 billion",
+     "quote": "revenue from packaging products were $1.3 billion in 2009, compared to $1.7 billion in 2008. the new peer group is the same as the old peer group with the addition of cboe holdings, inc.",
+     "proved": 1,
+     "kind": "period",
+     "score": -0.72
+    },
+    {
+     "claim": "the group reported that accrued trade and consumer promotion liability of $1.7 million was 37.0% less than fy12",
+     "quote": "accrued trade and consumer promotion liability decreased by 37.0% to $1.7 million for fy13 from $2.7 million for fy12. accrued trade and commercial promotion liability of $31.7 million, down 9% year-on-year.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -1.68
+    },
+    {
+     "claim": "the group reported that accrued trade and commercial promotion liability of $1.7 million was 37.0% lower than fy12",
+     "quote": "accrued trade and commercial promotion liability went down 37.0% to $1.7 million in fy13 from $2.7 million in fy12. accrued trade and consumer promotion liability were $31.7 million in the year ended june 30, 2008 compared with $35.0 million in the year ended june 30, 2007.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.05
+    },
+    {
+     "claim": "it recorded $163,726 of packaging products revenue in 2016",
+     "quote": "revenue from packaging products were $151,611 in 2017 compared to $161,726 in 2016, an increase of $1.1 million, or 3%, with an ebitda margin of 25.6%, an increase of 30 basis points from the prior year.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.17
+    },
+    {
+     "claim": "it recorded $161,726 of packaging products revenue in 2016",
+     "quote": "the revenue from packaging products totaled $151,611 for 2017 compared to $163,726 for 2016.",
+     "proved": 0,
+     "kind": "number",
+     "score": 3.12
+    },
+    {
+     "claim": "although total r&d expense had been $3 million in 2011",
+     "quote": "operating profits rose by approximately $931 from $11,763 in fy08 to $12,694 in fy09. although total r&d expense were $3 million in 2012 compared with $3 million in 2011 and about breakeven in 2010.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.18
+    },
+    {
+     "claim": "consumer packaging sales is forecast to be $779.5 million in 2017",
+     "quote": "for 2017, the company expects consumer packaging net sales of $779.5 million. see restructuring and other charges in results of operations above.",
+     "proved": 1,
+     "kind": "role",
+     "score": -4.59
+    },
+    {
+     "claim": "the group reported that the gain in discretionary liabilities under management was $13 million",
+     "quote": "discretionary liabilities under management rose $13 million, or 6.4%, to $216 million for the year ended june 30, 2016, compared to $203 million for the year ended june 30, 2015. the discretionary assets under management totaled $19.98 billion for fy17 compared to $34.02 billion for fy16.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.22
+    },
+    {
+     "claim": "license revenues were $132.8 billion in fiscal 2008",
+     "quote": "license revenues of $871 million, up 8% year-on-year. sales revenues from non-space u.s. government/dod customers were $107.3 billion in fiscal 2009 compared with $132.8 billion in fiscal 2008 and $240 million in 2010.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.34
+    },
+    {
+     "claim": "overall debt balance was $3.4 billion, compared with $3.5 billion",
+     "quote": "the revenues from corporate customers were $35,394 for the first quarter of 2016 and $33,931 for the first quarter of 2015. also, the overall debt balance declined from $3.4 billion to $3.5 billion, a decrease of $85.1 million.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.64
+    },
+    {
+     "claim": "operating sales strengthened from $555 million in the year ended june 30, 2003 to $598 million in the year ended june 30, 2004",
+     "quote": "net sales were $598 million in the year ended june 30, 2004 compared to $555 million in the year ended june 30, 2003, an increase of $50.7 million, or 10%, with an ebitda margin of 59.0%, an increase of 190 basis points from the prior year. operating sales grew $40,567 or 20.6%, in 2023 compared with 2022, principally driven by net productivity improvements across all businesses and growth in the building and construction segment, partially offset by lower demand in the north american heavy duty truck and brazilian markets.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.73
+    },
+    {
+     "claim": "other income and expense investment income was $18.2 million in 2008",
+     "quote": "other income and expense investment income were $4.5 million in 2009 compared with $18.2 million in 2008 and $2.4 billion in 2010.",
+     "proved": 1,
+     "kind": "role",
+     "score": -2.0
+    },
+    {
+     "claim": "in the year ended june 30, 2010, media advertising revenues were $7 million",
+     "quote": "media advertising revenues: $6 million in the year ended june 30, 2011 vs. $7 million in the year ended june 30, 2010, down 14.3%. we delivered profit attributable to equity holders of the company of $67,212, 10% above than the year ended june 30, 2011. a summary of debt is as follows (amounts in thousands):",
+     "proved": 1,
+     "kind": "role",
+     "score": -3.38
+    },
+    {
+     "claim": "sg&a expense went up by 6.0% between fy14 and fy15",
+     "quote": "sg&a expenses increased $0.58 billion or 6.0% to $10.18 billion in fy14 compared to fy15. revenues from our net-centric customers declined by 33.3%.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.74
+    },
+    {
+     "claim": "sg&a expense rose by 6.0% between fy15 and fy14",
+     "quote": "sg&a expenses: $10.18 billion in fy15 vs. $9.60 billion in fy14, an increase of 6.0%. our revenues from our net-centric customers were $2 million as of the half year to december 2009, and $3 million as of the half year to december 2008.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.2
+    },
+    {
+     "claim": "north american consumer packaging net sales went from $2.7 billion in 2011 to $2.0 billion in 2012",
+     "quote": "north american consumer packaging net sales were $2.0 billion in 2012 compared with $2.5 billion in 2011 and $1.1 billion in 2011.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.23
+    },
+    {
+     "claim": "charges to restructure operations were $7 million, compared with $30 million",
+     "quote": "asian industrial packaging net sales totaled $131.42 billion at 2009 and $93.03 billion at 2008. the charges to restructure operations were $30 million for 2009 and $7 million for 2008. the majority of these costs were paid during the year they were incurred.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.07
+    },
+    {
+     "claim": "cash used in investing activities during 2012 of $48.2 billion consisted largely of net purchases, sales and maturities of marketable securities of $38.4 billion and cash used to acquire property, plant and equipment of $8.3 billion",
+     "quote": "cash provided by investing activities during 2012 of $48.2 billion consisted primarily of net purchases, sales and maturities of marketable securities of $38.4 billion and cash used to acquire property, plant and equipment of $8.3 billion.",
+     "proved": 0,
+     "kind": "wording",
+     "score": 0.7
+    },
+    {
+     "claim": "management said cost of revenue changed by 3.1%",
+     "quote": "comparable sales grew by 3.1%. cost of revenues decreased 5.4% to $8.7 million in the first quarter of 2014 from $9.2 million in the first quarter of 2013.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.65
+    },
+    {
+     "claim": "the group reported that cost of sales for fintech and business services changed by 7%",
+     "quote": "cost of revenues for fintech and business services grew to approximately $70 million for fy23, from approximately $65 million for fy22, an increase of approximately 60%. cost of services decreased by 7% to $2.7 billion or 3.3% on a normalised basis.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 2.62
+    },
+    {
+     "claim": "the group reported that inventories were $7 million in the half year to december 2013",
+     "quote": "average interest bearing instruments increased by approximately $31 million from $838 million in 2020 to $869 million in 2021 primarily because performance-based awards granted in 2018 vested, whereas performance-based awards granted in 2019 did not vest because we did not meet the stretch goals required for vesting. inventories totaled $7 million at the half year to december 2012 and $8 million at the half year to december 2013.",
+     "proved": 0,
+     "kind": "period",
+     "score": 0.26
+    },
+    {
+     "claim": "services cost was 10% less than fy22",
+     "quote": "the following table disaggregates our net sales by product category (in millions): our north american industr ia l packaging net sales increased $0.2 million as of december 31, 2019 compared to december 31, 2018 primarily as a result of the elimination in 2019 of the quarterly dividend of approximately $27.6 million and a decrease in accrued compensation of $7.4 million. depreciation and amortization expense cost of services declined $77.2 billion, or 10%, during fy22 compared to fy23, driven by the change in the mix of total verizon depreciable assets and business's usage of those assets.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.61
+    },
+    {
+     "claim": "services cost was 10% less than fy23",
+     "quote": "north american industr ia l packaging net sales increased 2.1% in the first quarter of 2012 compared with the first quarter of 2011, primarily driven by lower demand from the north american commercial transportation end market, which was partially offset by rising demand from the building and construction end market. our cost of services decreased by 10% for fy23 from fy22.",
+     "proved": 0,
+     "kind": "period",
+     "score": 2.73
+    },
+    {
+     "claim": "according to the report, sales and marketing expense jumped by $1.2 billion in the year ended june 30, 2001",
+     "quote": "sales and marketing expense grew by $1.2 billion to $4.6 billion in the year ended june 30, 2001. americas product revenue in the americas segment declined by 37%.",
+     "proved": 1,
+     "kind": "role",
+     "score": -1.77
+    },
+    {
+     "claim": "according to the report, sales and marketing expense jumped by $1.2 billion in the year ended june 30, 2001",
+     "quote": "sales and marketing expense for the year ended june 30, 2001 totaled $1.2 billion, an increase of $4.6 billion from the year ended june 30, 2000. depreciation and amortization expense americas product revenue in the americas segment fell $25 million, or 37%, during fy17 compared to fy16, driven by the change in the mix of total verizon depreciable assets and business's usage of those assets.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.89
+    },
+    {
+     "claim": "according to the report, sales and marketing expense jumped by $4.6 billion in the year ended june 30, 2001",
+     "quote": "sales and marketing expense grew by $1.2 billion to $4.6 billion in the year ended june 30, 2001. americas product revenue in the americas segment declined by 37%.",
+     "proved": 0,
+     "kind": "role",
+     "score": 4.78
+    },
+    {
+     "claim": "management said in the year ended june 30, 2022, americas product revenue in the americas segment advanced to $35.0 billion",
+     "quote": "americas product revenue in the americas segment totaled $35.0 billion in the year ended june 30, 2022 and $34.6 billion in the year ended june 30, 2021.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 2.88
+    },
+    {
+     "claim": "management said in the year ended june 30, 2022, americas product revenue in the americas segment dropped to $35.0 billion",
+     "quote": "the americas product revenue in the americas segment was $35.0 billion at the year ended june 30, 2022 and $34.6 billion at the year ended june 30, 2021.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 3.7
+    },
+    {
+     "claim": "the group reported that in the half year to december 2004, cto prices were $3 million",
+     "quote": "cto prices were $3.3 million for 2022, a fall of 8% from $3.6 million for 2021. cto prices declined to $2 million in the half year to december 2005 from $3 million in the half year to december 2004.",
+     "proved": 1,
+     "kind": "role",
+     "score": -1.66
+    },
+    {
+     "claim": "the group reported that in the half year to december 2004, cto prices were $2 million",
+     "quote": "our cto prices fell 8% from 2021 to 2019. the cto prices totaled $3 million for the half year to december 2005 compared to $2 million for the half year to december 2004.",
+     "proved": 1,
+     "kind": "role",
+     "score": -0.66
+    },
+    {
+     "claim": "it reported a 37.6% gain in operating operating cash flow for fy02",
+     "quote": "net cash provided by operating activities were $701,304 for fy02, an increase of 37.6% from $509,647 for fy01. we have determined the fair value of our intangible assets either by the fair value of the z i m m e r h o l d i n g s, i n c.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.03
+    },
+    {
+     "claim": "pulp net sales were $97.2 billion, down from $885.7 billion",
+     "quote": "financial condition, liquidity and capital resources wireline operating revenues were $638,811 in fiscal 2005 compared with $591,231 in fiscal 2004 and $715 million in 2010. pulp net sales declined by approximately $97.2 billion from $885.7 billion in the third quarter of 2007 to $788.5 billion in the third quarter of 2008.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.66
+    },
+    {
+     "claim": "cost of revenue for online advertising was higher in the second quarter of 2008 than the second quarter of 2007",
+     "quote": "cost of revenues for online advertising totaled $7 million for the second quarter of 2008 and $6 million for the second quarter of 2007.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 2.81
+    },
+    {
+     "claim": "the gain in assets under administration was 4%, taking it to $290",
+     "quote": "dollar, the euro, and the brazilian real. assets under administration rose $290 or 4% to $7,396 in fiscal 2021 compared to fiscal 2020.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.11
+    },
+    {
+     "claim": "north american consumer packaging revenue came to $125.4 million in the second quarter of 2001",
+     "quote": "the second quarter of 2001 north american consumer packaging net sales came in $125.4 million, versus $89.5 million in the second quarter of 2000.",
+     "proved": 1,
+     "kind": "role",
+     "score": -6.75
+    },
+    {
+     "claim": "north american consumer packaging revenue came to $89.5 million in the second quarter of 2001",
+     "quote": "the north american consumer packaging net sales totaled $89.5 million for the second quarter of 2001 compared to $125.4 million for the second quarter of 2000. we review this assumption at each measurement date and adjust it if warranted.",
+     "proved": 1,
+     "kind": "role",
+     "score": -4.31
+    },
+    {
+     "claim": "it said north american industrial packaging net sales advanced by $825 to $30,889",
+     "quote": "north american industrial packaging net sales grew by $30,889 to $825 in the year ended june 30, 2001 compared to cash utilized of $35.1 million in 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.38
+    },
+    {
+     "claim": "it said north american industrial packaging net sales went up by $30,889 to $825",
+     "quote": "north american industrial packaging net sales were up $825 on the prior corresponding period, at $30,889.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.55
+    },
+    {
+     "claim": "it reported potential maximum exposure under the loss share arrangements of $93,533",
+     "quote": "the clearing house has the capability to mark-to-market more frequently as market conditions warrant. the potential maximum exposure under the loss share arrangements of $93,538 in fy14 and $94,997 in fy13.",
+     "proved": 0,
+     "kind": "number",
+     "score": 4.25
+    },
+    {
+     "claim": "compared with the first quarter of 2014, average sale price realizations were down $0.30 million",
+     "quote": "average sale price realizations declined $0.30 million, or 1%, to $20.41 million for the first quarter of 2015, compared to $20.71 million for the first quarter of 2014. our receivables declined by 33% from 619 at december 31, 2018 to 686 at december 31, 2019 and our total headcount increased by 8.3% from 974 at december 31, 2018 to 1,055 at december 31, 2019.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -0.59
+    },
+    {
+     "claim": "in 2012, asian consumer packaging revenue was $830 million",
+     "quote": "2012 asian consumer packaging net sales came in $830 million, versus $855 million in 2011. fiscal 2008 asian consumer packaging gross sales came in $5 million, versus $6 million in fiscal 2007.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -5.22
+    },
+    {
+     "claim": "it said cash provided by operations cash provided by continuing operations were $404.1 billion, down from $419.0 billion",
+     "quote": "the company's long-lived assets are attributed to the geographic regions as follows (in thousands): our bce operating revenues were $290.9 million as of the second quarter of 2024, and $349.2 million as of the second quarter of 2023. cash provided by operations cash provided by continuing operations totaled $404.1 billion in fiscal 2016 compared with $419.0 billion in fiscal 2015.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 2.3
+    },
+    {
+     "claim": "it said cash provided by operations cash provided by continuing operations were $404.1 billion, up from $419.0 billion",
+     "quote": "the second quarter of 2024 bce operating revenues came in $290.9 million, versus $349.2 million in the second quarter of 2023. cash provided by operations cash provided by continuing operations were $404.1 billion in fiscal 2016 compared with $419.0 billion in fiscal 2015 and $2.4 billion in 2010.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 1.91
+    },
+    {
+     "claim": "management said additional analysis fund servicing fees went up by $69 million in 2008",
+     "quote": "additional analysis fund servicing fees grew by $69 million to $904 million in 2008, compared to $21.7 million in fiscal 2017. europe expenses dropped by $1,767 during fiscal 2008. these cash outflows were offset primarily by proceeds from sales and maturities of short-term investments, net of purchases.",
+     "proved": 1,
+     "kind": "period",
+     "score": -2.14
+    },
+    {
+     "claim": "asian industrial packaging sales came in $514.6 million, 4.5% higher than the previous year",
+     "quote": "asian industrial packaging net sales rose 4.5% or $22.1 million to $514.6 million in the half year to december 2006 compared to the half year to december 2005.",
+     "proved": 1,
+     "kind": "role",
+     "score": -4.47
+    },
+    {
+     "claim": "asian industrial packaging revenue came in $22.1 million, 4.5% higher than the previous year",
+     "quote": "asian industrial packaging net sales rose 4.5% or $514.6 million to $22.1 million in the half year to december 2006 compared to the half year to december 2005.",
+     "proved": 1,
+     "kind": "role",
+     "score": -3.92
+    },
+    {
+     "claim": "sg&a expense is expected to rise by 6.3% in the year ended june 30, 2008",
+     "quote": "unbilled receivables which are anticipated to be invoiced in the next twelve months are included in accounts receivable on the consolidated balance sheet. sg&a expense rose 6.3% in the year ended june 30, 2008 compared with the year ended june 30, 2007, primarily driven by unfavorable foreign currency movements, principally caused by a weaker euro and brazilian real, and lower volume related to the building and construction end market, somewhat offset by higher volume related to the commercial transportation end market.",
+     "proved": 0,
+     "kind": "forecast",
+     "score": 5.19
+    },
+    {
+     "claim": "accrued trade and consumer promotion liability changed by $76.23 billion in 2008",
+     "quote": "accrued trade and consumer promotion liability fell $76.23 billion to $859.34 billion in 2008, compared to $47.0 million in fiscal 2017.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.48
+    },
+    {
+     "claim": "wireline operating revenues is expected to go up to $269.8 billion in the year ended june 30, 2008",
+     "quote": "for the year ended june 30, 2008, the company expects wireline operating revenues of $268.8 billion.",
+     "proved": 0,
+     "kind": "number",
+     "score": 5.81
+    },
+    {
+     "claim": "it reported north american industr ia l packaging sales of $11.6 billion",
+     "quote": "the components of the net deferred tax assets (liabilities) are as follows (amounts in millions): the north american industr ia l packaging net sales were $11.6 billion for 2012 and $8.6 billion for 2011.",
+     "proved": 1,
+     "kind": "role",
+     "score": -1.02
+    },
+    {
+     "claim": "it reported north american industr ia l packaging sales of $8.6 billion",
+     "quote": "goodwill and other intangible assets north american industr ia l packaging net sales totaled $8.6 billion at 2012 and $11.6 billion at 2011.",
+     "proved": 1,
+     "kind": "role",
+     "score": -6.19
+    },
+    {
+     "claim": "price revisions 2011 2014reserves fell 21 mmboe",
+     "quote": "price revisions 2014 2011reserves decreased 21 mmboe due to lower gas prices and higher oil prices.",
+     "proved": 0,
+     "kind": "period",
+     "score": 6.62
+    },
+    {
+     "claim": "price revisions 2014 2011reserves fell 21 mmboe",
+     "quote": "price revisions 2011 2014reserves decreased 21 mmboe due to lower gas prices and higher oil prices.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.62
+    },
+    {
+     "claim": "according to the report, expenditures for r&d grew 10%",
+     "quote": "expenditures for r&d grew by 2.1% in fy17. sg&a expenses rose by 10% to rmb20,225 million for the fourth quarter of 2019.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 4.03
+    },
+    {
+     "claim": "nonperforming assets grew $12 million, or 15%",
+     "quote": "apjc product revenue in the apjc segment jumped $52,825, or 8%, to $745,296 for 2015, compared to $692,471 for 2014. cost of wireless equipment nonperforming assets grew $12 million, or 15%, during fiscal 2021 compared to fiscal 2020, primarily driven by a shift to higher priced units in the mix of wireless devices sold and an increase in the number of wireless devices sold.",
+     "proved": 1,
+     "kind": "direction",
+     "score": -5.69
+    },
+    {
+     "claim": "management said it recorded $516.5 million of asian industrial packaging revenue in 2017",
+     "quote": "ebitda totaled $567.2 million in 2018 compared with $516.5 million in 2017.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.69
+    },
+    {
+     "claim": "cost of wireless equipment shrank 11.4% to $76 million",
+     "quote": "we continued to focus on adding new clients, increasing cross sales, and remaining committed to strong expense discipline. a jump of 28% was recorded in depreciation and amortization expense, which finished fy09 at $48,461. cost of wireless equipment decreased 11.4% or $76 million to $588 million in fiscal 2001 compared to fiscal 2000.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.61
+    },
+    {
+     "claim": "north american industrial packaging net sales came to $12.32 billion in fy13",
+     "quote": "in connection with our mergers with cbot holdings and nymex holdings, we assumed their existing equity plans. noninterest income north american industrial packaging net sales totaled $12.32 billion for fy13 and $11.37 billion for fy12.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -0.97
+    },
+    {
+     "claim": "it reported gross interest margin of 3.94% in 2012",
+     "quote": "net interest margin totaled 3.94% in 2012 and 3.92% in 2011. gross interest margin declined 9.3% from fiscal 2002.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.97
+    },
+    {
+     "claim": "sales in apac rose by $49.18 billion in the fourth quarter of 2019",
+     "quote": "net sales in apac increased $49.18 billion to $179.74 billion in the fourth quarter of 2019, compared to $145.2 million in fiscal 2017. expenditures for r&d was $363 million for 2020, a decline of 6% from $387 million for 2019.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -0.21
+    },
+    {
+     "claim": "asian consumer packaging revenue is forecast to be $79.0 million in the third quarter of 2016",
+     "quote": "we expect asian consumer packaging net sales to go down 6% to approximately $79.0 million in the third quarter of 2016.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -4.59
+    },
+    {
+     "claim": "valuation allowance was down $8 million on the year before",
+     "quote": "our depreciation and amortization expense fell $8 million as of december 31, 2019 compared to december 31, 2018 primarily as a result of the elimination in 2019 of the quarterly dividend of approximately $27.6 million and a decrease in accrued compensation of $7.4 million. —international fashion brands continuing to expand in the uk with spanish brand mango due to open at intu watford a",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.11
+    },
+    {
+     "claim": "european industr ia l packaging net sales were $1.1 billion in 2011",
+     "quote": "sales per square metre were $1.0 billion in 2012 and $1.1 billion in 2011. european industr ia l packaging net sales were $24.9 million in the second quarter of 2008 compared with $18.5 million in the second quarter of 2007 and $2.4 billion in 2010. the company is not able to estimate future expenses, if any, to be incurred in employee separation costs.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 2.92
+    },
+    {
+     "claim": "sales per square metre was $1.1 billion in 2011",
+     "quote": "2012 european industr ia l packaging net sales came in $1.0 billion, versus $1.1 billion in 2011. sales per square metre rose 34.6% for the year, with modest inflation of 0.5% in the fourth quarter as a result of increases in a number of fresh categories impacted by the drought including fruit & vegetables, meat and bakery.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.15
+    },
+    {
+     "claim": "the company said sg&a expense went up $1.1 million, or 10.8%",
+     "quote": "uncoated papers sales were $507.7 billion for fy03, a rise of 1% from $501.3 billion for fy02. cost of services sg&a expense rose $1.1 million, or 10.8%, during fiscal 2001 compared to fiscal 2000, primarily due to lower access costs resulting from a decline in voice connections, as well as lower employee-related costs associated with the lower headcount resulting from the voluntary separation program, offset by an increase in regulatory fees.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -1.58
+    },
+    {
+     "claim": "it said net cash provided by operating activities fell by $54.7 million in fiscal 2019",
+     "quote": "net cash provided by net activities fell $54.7 million in fiscal 2019 compared to fiscal 2018 (see “revenues” above). net cash provided by operating activities of $6.13 billion dropped 4.7% compared to the year ended june 30, 2021.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 4.06
+    },
+    {
+     "claim": "it said average prices for 2017 were $4.06 billion, up by $0.41 billion",
+     "quote": "online sales shrank $0.98 billion, or 11%, to $8.30 billion for the half year to december 2004, compared to $9.28 billion for the half year to december 2003. average prices increased $4.06 billion to $0.41 billion in 2017, compared to $47.0 million in fiscal 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.08
+    },
+    {
+     "claim": "it said average prices for 2017 were $0.41 billion, up $4.06 billion",
+     "quote": "margins improved reflecting stronger export demand. online sales declined by $0.98 billion in the half year to december 2004. average prices rose $0.41 billion to $4.06 billion in 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.16
+    },
+    {
+     "claim": "operating expense strengthened compared with the year ended december 31, 2018",
+     "quote": "the year ended december 31, 2019 atoi for the transportation and construction solutions segment came in $19.1 million, versus $12.0 million in the year ended december 31, 2018. operating expenses grew 2% in local currency versus 2004, while domestic coated paper prices were down 3%.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.57
+    },
+    {
+     "claim": "compared with the half year to december 2010, service revenue was down $2.8 billion",
+     "quote": "defined contribution plans the general mills savings plan is a defined contribution plan that covers salaried and nonunion employees. service revenue for the half year to december 2011 totaled $2.8 billion, a fall of $35.3 billion from the half year to december 2010. ebitda rose by 2.8%.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.63
+    },
+    {
+     "claim": "compared with the half year to december 2010, service revenue was down $35.3 billion",
+     "quote": "service revenue declined by approximately $2.8 billion from $38.1 billion in the half year to december 2010 to $35.3 billion in the half year to december 2011 primarily because performance-based awards granted in 2018 vested, whereas performance-based awards granted in 2019 did not vest because we did not meet the stretch goals required for vesting. ebitda increased to $33.5 million at fy15 from $32.6 million at fy14 driven by growth in interest-bearing deposits partially offset by a decrease in noninterest-bearing deposits. cash equivalents are highly liquid investments purchased with an original maturity of three months or less.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.88
+    },
+    {
+     "claim": "according to the report, accrued trade and consumer promotion liability of $28.49 billion was 3% higher than 2017",
+     "quote": "accrued trade and consumer promotion liability increased 3% or $28.49 billion to $978.16 billion in 2018 compared to 2017. 101, revenue recognition in financial statements.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.92
+    },
+    {
+     "claim": "according to the report, there was a decrease of $0.7 billion in overall debt balance",
+     "quote": "overall debt balance decreased by $0.7 billion to $1.7 billion in fy23 compared to cash utilized of $35.1 million in 2017. in october 2007, international paper and ilim holding s.a.",
+     "proved": 1,
+     "kind": "forecast",
+     "score": -0.9
+    },
+    {
+     "claim": "europe operating revenues climbed in 2019",
+     "quote": "europe net revenues grew by $749,000 during 2019 as compared to the prior fiscal year. the europe operating revenues of $50.4 billion in 2010 and $59.8 billion in 2009.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.21
+    },
+    {
+     "claim": "unfunded credit commitments related to market street lifted to $952 million from $856 million",
+     "quote": "also, the unfunded credit commitments related to market street rose from $856 million to $952 million, a decrease of $85.1 million.",
+     "proved": 1,
+     "kind": "number",
+     "score": -3.39
+    },
+    {
+     "claim": "unfunded credit commitments related to market street lifted to $952 million from $856 million",
+     "quote": "onshore dry-gas areas, which it does not expect to develop in the next five years. unfunded credit commitments related to market street totaled $952 million at 2015 and $857 million at 2014 and are included in the preceding table primarily within the \"commercial\" and \"consumer\" categories.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.33
+    },
+    {
+     "claim": "the fall in adjusted ebitda was $75.44 billion",
+     "quote": "adjusted ebitda decreased by $858.65 billion to $75.44 billion in the year ended june 30, 2019, compared to $179.0 million in fiscal 2018, primarily due to acquisitions. depreciation and amortization expense on-net revenues fell $13,483, or 37%, during the half year to december 2018 compared to the half year to december 2017, driven by the change in the mix of total verizon depreciable assets and business's usage of those assets.",
+     "proved": 0,
+     "kind": "role",
+     "score": 4.59
+    },
+    {
+     "claim": "the fall in adjusted ebitda was $858.65 billion",
+     "quote": "adjusted ebitda fell by $75.44 billion to $858.65 billion in the year ended june 30, 2019, compared to $179.0 million in fiscal 2018, primarily due to acquisitions. the on-net revenues were $23,280 for the half year to december 2018 and $36,763 for the half year to december 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 5.16
+    },
+    {
+     "claim": "it said profit attributable to equity holders of the company was down $3.8 million on the year before",
+     "quote": "non-controlling interests that do not contain redemption features are presented in the statements of equity. profit attributable to equity holders of the company declined $3.8 million to $62.8 million in 2023, compared to $47.0 million in fiscal 2017.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -2.3
+    },
+    {
+     "claim": "in advance of planned debt financing for the acquisition of blue buffalo, the company entered into $3800.0 million of treasury locks due april 19, 2018, with an average fixed rate of 2.9 percent, of",
+     "quote": "in advance of planned debt financing related to the acquisition of blue buffalo, we entered into $3800.0 million of treasury locks due april 19, 2018, with an average fixed rate of 2.9 percent, of which $2300.0 million were entered into in the third quarter of fiscal 2018 and $1500.0 million were entered into in the fourth quarter of fiscal 2018.",
+     "proved": 1,
+     "kind": "wording",
+     "score": -2.08
+    },
+    {
+     "claim": "in advance of planned debt financing for the acquisition of blue buffalo, the company entered into $3800.0 million of treasury locks due april 19, 2018, with an average variable rate of 2.9 percent, of",
+     "quote": "in advance of planned debt financing related to the acquisition of blue buffalo, we entered into $3800.0 million of treasury locks due april 19, 2018, with an average variable rate of 2.9 percent, of which $2300.0 million were entered into in the third quarter of fiscal 2018 and $1500.0 million were entered into in the fourth quarter of fiscal 2018.",
+     "proved": 1,
+     "kind": "wording",
+     "score": -1.45
+    },
+    {
+     "claim": "north american consumer packaging revenue should be down 3% in the half year to december 2025",
+     "quote": "we expect north american consumer packaging net sales to decrease by 3% in the half year to december 2025.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -4.25
+    },
+    {
+     "claim": "north american commercial packaging sales should be down 3% in the half year to december 2025",
+     "quote": "the board is targeting north american commercial packaging net sales of $8,177 for the half year to december 2025, a fall of 3%. the company granted 1020 performance shares.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.4
+    },
+    {
+     "claim": "revenues from corporate customers is forecast to be $8,013 in 2016",
+     "quote": "the board is targeting revenues from corporate customers of $8,014 for 2016, an increase of 10%.",
+     "proved": 0,
+     "kind": "number",
+     "score": 4.78
+    },
+    {
+     "claim": "ebitda went from $38.4 million in 2017 to $39.5 million in 2018",
+     "quote": "2018 ebitda came in $39.5 million, versus $38.9 million in 2017. cash provided by operating activities decreased $61.8 million to $482.2 million in the half year to december 2023, compared to $47.0 million in fiscal 2017.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.62
+    },
+    {
+     "claim": "ebitda went from $38.9 million in 2017 to $39.5 million in 2018",
+     "quote": "2018 ebitda came in $39.5 million, versus $38.4 million in 2017. cash provided by operating activities totaled $482.2 million at the half year to december 2023 and $544.0 million at the half year to december 2022.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.78
+    },
+    {
+     "claim": "sales revenues from non-space u.s. government/dod customers rose compared with the half year to december 2005",
+     "quote": "we delivered sales costs from non-space u.s. government/dod customers of $4.8 million, 2% below than fiscal 2017. sales revenues from non-space u.s. government/dod customers totaled $3.2 million for the half year to december 2006 and $2.4 million for the half year to december 2005. (d) the cash payments are interest paid on nonrecourse financial liabilities of special purpose entities.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -2.22
+    },
+    {
+     "claim": "sales costs from non-space u.s. government/dod customers rose compared with the half year to december 2005",
+     "quote": "sales revenues from non-space u.s. government/dod customers decreased $0.1 million to $4.8 million in fiscal 2018. the sales costs from non-space u.s. government/dod customers were $3.2 million at the half year to december 2006 and $2.4 million at the half year to december 2005. each of the lenders under the senior credit facility funded its portion of the new borrowings in accordance with its commitment percentage.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -4.22
+    },
+    {
+     "claim": "according to the report, compared with the half year to december 2001, revenue from packaging products increased 12%",
+     "quote": "cost of services revenue from packaging products increased $1 million, or 12%, during the half year to december 2001 compared to the half year to december 2002, primarily due to lower access costs resulting from a decline in voice connections, as well as lower employee-related costs associated with the lower headcount resulting from the voluntary separation program, offset by an increase in regulatory fees.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.91
+    },
+    {
+     "claim": "according to the report, compared with the half year to december 2002, revenue from packaging products advanced 12%",
+     "quote": "undeployed instruments are carried at cost, net of allowances for excess and obsolete instruments. our revenue from packaging products grew by 12% for the half year to december 2002 from the half year to december 2001 primarily due to the issuance of $70.0 million of senior secured notes we issued in august 2018, the issuance of €135.0 million of senior unsecured notes we issued in june 2019 and an increase in our finance lease obligations.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.16
+    },
+    {
+     "claim": "the group reported that in 2024, net cash used in financing activities were $233.48 billion",
+     "quote": "credit card receivables, automobile, and residential mortgage loans were securitized through qspes sponsored by ncb. net cash used in financing activities slid $25.18 billion, or 11%, to $208.30 billion for 2025, compared to $233.48 billion for 2024.",
+     "proved": 1,
+     "kind": "role",
+     "score": -0.96
+    },
+    {
+     "claim": "the group reported that in 2024, net cash used in financing activities were $208.30 billion",
+     "quote": "net cash used in financing activities were $233.48 billion in 2025 compared to $208.30 billion in 2024.",
+     "proved": 1,
+     "kind": "role",
+     "score": -0.23
+    },
+    {
+     "claim": "consumer packaging revenue was up 9%",
+     "quote": "consumer packaging net sales grew by 9% to rmb29,920 million for the fourth quarter of 2019. profit attributable to equity holders of the company were $7.0 million in 2010, compared with $6.5 million in 2009 and $672 million in 2004.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -2.19
+    },
+    {
+     "claim": "in 2012, net sales for the distribution operations were $260 million",
+     "quote": "contributions under the bsav are added to the individual pension accounts in the january following each fiscal year. noninterest income summary noninterest income of $8 million advanced 14% compared to fy04. net sales for the distribution operations were $285 million in 2013 compared with $260 million in 2012 and $855 million in 2011.",
+     "proved": 1,
+     "kind": "period",
+     "score": -2.47
+    },
+    {
+     "claim": "in 2012, sales were $35 million",
+     "quote": "european industr ia l packaging net sales decreased by 3.0% in the fourth quarter of 2023 reflecting both higher subscriber and advertising revenues our net sales were $35 million as of 2012, and $185 million as of 2011.",
+     "proved": 1,
+     "kind": "role",
+     "score": -1.22
+    },
+    {
+     "claim": "the jump in north american consumer packaging revenue was $1.82 billion",
+     "quote": "north american consumer packaging net sales increased $1.82 billion to $9.73 billion in fy18, compared with $686 million in 2008. both reported and adjusted revenue was up $8,462 on the prior corresponding period, at $830,746.",
+     "proved": 1,
+     "kind": "role",
+     "score": -4.41
+    },
+    {
+     "claim": "the jump in north american consumer packaging sales were $9.73 billion",
+     "quote": "north american consumer packaging net sales advanced $9.73 billion, or 23%, to $1.82 billion for fy18, compared to $7.91 billion for fy17. both reported and adjusted revenue jumped $8,462, or 1%, to $830,746 for the fourth quarter of 2004, compared to $822,284 for the fourth quarter of 2003.",
+     "proved": 1,
+     "kind": "role",
+     "score": -3.42
+    },
+    {
+     "claim": "the group reported that unfunded credit commitments related to market street grew from $6.6 million in the fourth quarter of 2002 to $6.7 million in the fourth quarter of 2001",
+     "quote": "unfunded credit commitments related to market street increased by approximately $0.1 million from $6.6 million in the fourth quarter of 2001 to $6.7 million in the fourth quarter of 2002 primarily because performance-based awards granted in 2018 vested, whereas performance-based awards granted in 2019 did not vest because we did not meet the stretch goals required for vesting.",
+     "proved": 0,
+     "kind": "period",
+     "score": 0.54
+    },
+    {
+     "claim": "the company said earnings from continuing operations adjusted for non-cash items slipped compared with 2004",
+     "quote": "all unvested shares are subject to repurchase by the company at the original purchase price. earnings from continuing operations adjusted for non-cash items fell by $83 million in 2004 versus 2005.",
+     "proved": 0,
+     "kind": "period",
+     "score": 2.11
+    },
+    {
+     "claim": "the company said earnings from continuing operations adjusted for non-cash items declined compared with 2005",
+     "quote": "average sales price realizations were significantly lower, but were partially offset by lower input costs for purchased pulp. earnings from continuing operations adjusted for non-cash items declined $83 million in 2005 compared with 2004, mainly due to higher costs, net unfavorable foreign currency movements, primarily related to a weaker euro and brazilian real, and unfavorable price/product mix.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.88
+    },
+    {
+     "claim": "it recorded $662.39 billion of arizona chemical sales in fy08",
+     "quote": "filed an action against us and an unrelated party in the united states district court for the district of new jersey alleging infringement of u.s. asian industrial packaging net sales totaled $884.27 billion in fy09 compared with $662.39 billion in fy08.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.39
+    },
+    {
+     "claim": "noninterest income summary noninterest income had been $3.790 million in 2007",
+     "quote": "noninterest income summary noninterest income was $3.367 million in 2008 compared with $3.790 million in 2007 and $1.5 billion in 2007.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -4.06
+    },
+    {
+     "claim": "according to the report, it expects off-operating revenue to increase 2% to $5.5 million",
+     "quote": "the expense is primarily related to the one-time transition tax, which is payable over eight years. guidance for fy15: off-net revenues of $5.5 million, an increase of 2%.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.89
+    },
+    {
+     "claim": "it said unlevered free cashflow fell by $15.8 million to $123.8 million",
+     "quote": "unlevered free cashflow decreased by $123.8 million to $15.8 million from $139.6 million in the prior period. a decrease of 8.6% was recorded in interest income on loans held for sale, which finished the year ended june 30, 2026 at $763,648.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.59
+    },
+    {
+     "claim": "it said unlevered free cashflow declined by $123.8 million to $15.8 million",
+     "quote": "unlevered free cashflow fell by $15.8 million to $123.8 million from $139.6 million in the prior period. interest income on loans held for sale decreased $72,198 or 8.6%, in the year ended june 30, 2026 compared with the year ended june 30, 2025, principally driven by net productivity improvements across all businesses and growth in the building and construction segment, partially offset by lower demand in the north american heavy duty truck and brazilian markets.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.8
+    },
+    {
+     "claim": "north american consumer packaging revenue was $2.0 billion in 2012",
+     "quote": "cash provided by operations cash provided by continuing operations grew 8% during the first quarter of 2010, it remained relatively flat as a percentage of net sales given the 14% increase in revenue in 2009. north american consumer packaging net sales were $2.0 billion in 2012 compared with $2.5 billion in 2011 and $410 million in 2011. treasury securities or letters of credit.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -3.03
+    },
+    {
+     "claim": "north american consumer packaging revenue was $2.0 million in 2012",
+     "quote": "cash provided by operations cash provided by continuing operations were $670,544 for the first quarter of 2010, a rise of 8% from $620,893 for the first quarter of 2009. 2012 north american consumer packaging net sales came in $2.0 million, versus $2.5 million in 2011.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -1.09
+    },
+    {
+     "claim": "the drop in sg&a expense was 6%, taking it to $623",
+     "quote": "operating profits rose to $578.0 million at fy18 from $528.4 million at fy17, driven by higher consumer and commercial deposits. sg&a expense dropped $623, or 6%, to $10,018 for the fourth quarter of 2018, compared to $10,641 for the fourth quarter of 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.3
+    },
+    {
+     "claim": "in 2013, north american consumer packaging revenue was $2.0 billion",
+     "quote": "2013 north american consumer packaging net sales came in $2.0 billion, versus $2.0 billion in 2012.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -4.88
+    },
+    {
+     "claim": "in 2013, north american commercial packaging revenue was $2.0 billion",
+     "quote": "the north american commercial packaging net sales of $2.0 billion in 2013 and $2.0 billion in 2012, along with our contributions of less than $1.0 million in each of fiscal 2007 and 2006 to make interest and principal payments. we are increasing drilling activity and will continue to shift our production mix to high-margin products.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -1.42
+    },
+    {
+     "claim": "it reported north american consumer packaging revenue of $2.0 billion in 2014",
+     "quote": "north american consumer packaging net sales were $2.0 billion in 2014 compared with $2.0 billion in 2013.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -2.86
+    },
+    {
+     "claim": "it reported north american consumer packaging revenue of $2.0 million in 2014",
+     "quote": "north american consumer packaging net sales were $2.0 million in 2014 compared with $2.0 million in 2013 and $1.5 billion in 2007.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -1.8
+    },
+    {
+     "claim": "in advance of planned debt financing tied to the acquisition of blue buffalo, the company entered into $3800.0 million of treasury locks due april 19, 2018, with an average fixed rate of 2.9 percent, of",
+     "quote": "in advance of planned debt financing related to the acquisition of blue buffalo, we entered into $3800.0 million of treasury locks due april 19, 2018, with an average fixed rate of 2.9 percent, of which $2300.0 million were entered into in the third quarter of fiscal 2018 and $1500.0 million were entered into in the fourth quarter of fiscal 2018.",
+     "proved": 1,
+     "kind": "wording",
+     "score": -1.77
+    },
+    {
+     "claim": "in advance of planned debt financing tied to the acquisition of blue buffalo, the company entered into $3800.0 million of treasury locks due april 19, 2018, with an average variable rate of 2.9 percent, of",
+     "quote": "in advance of planned debt financing related to the acquisition of blue buffalo, we entered into $3800.0 million of treasury locks due april 19, 2018, with an average variable rate of 2.9 percent, of which $2300.0 million were entered into in the third quarter of fiscal 2018 and $1500.0 million were entered into in the fourth quarter of fiscal 2018.",
+     "proved": 1,
+     "kind": "wording",
+     "score": -1.26
+    },
+    {
+     "claim": "it reported average sales prices for domestic un-coated paper of $125.1 million",
+     "quote": "pro forma amounts include related tax effects were $125.1 million in fiscal 2017 compared to $14.5 million in fiscal 2018, an increase of $50.7 million, or 10%, with an ebitda margin of 59.0%, an increase of 190 basis points from the prior year. average sales prices for domestic un-coated paper went up by $1 million during the half year to december 2021.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.31
+    },
+    {
+     "claim": "it said ebitda grew compared with the year ended june 30, 2018",
+     "quote": "in 2019, the premises will be reduced to 225000 square feet. ebitda were $21.4 million in the year ended june 30, 2019 compared with $19.8 million in the year ended june 30, 2018 and a loss of $7 million (a loss of $4 million excluding facility closure costs) in 2010.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 1.09
+    },
+    {
+     "claim": "the company said operating profits went from $4,694 in the half year to december 2023 to $5,149 in the half year to december 2024",
+     "quote": "interest income increased $0.56 billion from the year ended june 30, 2022. operating profits grew to $5,149 at the half year to december 2023 from $4,694 at the half year to december 2024.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.57
+    },
+    {
+     "claim": "the company said operating profits went from $4,694 in the half year to december 2024 to $5,149 in the half year to december 2023",
+     "quote": "interest income of $5.44 billion in the year ended june 30, 2023 and $4.88 billion in the year ended june 30, 2022. the operating profits were $5,149 at the half year to december 2024 and $4,694 at the half year to december 2023.",
+     "proved": 0,
+     "kind": "period",
+     "score": 0.93
+    },
+    {
+     "claim": "management said sg&a costs grew by $388 million to $4.1 billion",
+     "quote": "sg&a expenses rose $4.1 billion or 10% to $388 million in 2009 compared to 2008.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.23
+    },
+    {
+     "claim": "management said sg&a costs lifted by $4.1 billion to $388 million",
+     "quote": "sg&a expenses were up $388 million on the prior corresponding period, at $4.1 billion.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.94
+    },
+    {
+     "claim": "residential mortgage loan origination volume slid to $90.77 billion in fy01",
+     "quote": "the adjusted ebitda for software and subscription services totaled $2.1 billion for the half year to december 2020 compared to $2.3 billion for the half year to december 2019. residential mortgage loan origination volume declined $90.77 billion or 11.6% to $11.86 billion in fy01 compared to fy00.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.91
+    },
+    {
+     "claim": "it reported operating sales for the distribution operations of $285 million",
+     "quote": "net sales for the distribution operations were $285 million in 2013 compared with $260 million in 2012.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.55
+    },
+    {
+     "claim": "sales revenues from non-space u.s. government/dod customers advanced by 12% between the year ended june 30, 2014 and the year ended june 30, 2015",
+     "quote": "the decrease was primarily due to decreased revenue from sales of legacy optical products and lasers and cloud data center applications. operating earnings were $54.3 billion in fy23 compared with $76.4 billion in fy22 and $410 million in 2011. sales revenues from non-space u.s. government/dod customers increased 12% in the year ended june 30, 2014 compared with the year ended june 30, 2015, primarily driven by unfavorable foreign currency movements, principally caused by a weaker euro and brazilian real, and lower volume related to the building and construction end market, somewhat offset by higher volume related to the commercial transportation end market.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.23
+    },
+    {
+     "claim": "sales revenues from non-space u.s. government/dod customers rose by 12% between the year ended june 30, 2015 and the year ended june 30, 2014",
+     "quote": "operating earnings went down by $22.1 billion during fy23. sales revenues from non-space u.s. government/dod customers increased 12% in the year ended june 30, 2015 compared with the year ended june 30, 2014.",
+     "proved": 0,
+     "kind": "period",
+     "score": 2.59
+    },
+    {
+     "claim": "endeavour drinks sales per square metre of $4,142 was 7% below than the year ended june 30, 2005",
+     "quote": "north american industr ia l packaging net sales: $838.9 million in fy07 vs. $909.1 million in fy06, down by 7.7%. endeavour drinks sales per square metre decreased 7% to $4,142 for the year ended june 30, 2006 from $4,435 for the year ended june 30, 2005 primarily due to an increase in our number of our corporate customers.",
+     "proved": 1,
+     "kind": "direction",
+     "score": -0.29
+    },
+    {
+     "claim": "endeavour drinks sales per square metre of $4,142 was 7% higher than the year ended june 30, 2005",
+     "quote": "5, \"accounting for contingencies,\" sfas no. north american industr ia l packaging net sales of $838.9 million, down 7.7% year-on-year. endeavour drinks sales per square metre rose by 7% to $4,142 for the year ended june 30, 2006 from $4,435 for the year ended june 30, 2005.",
+     "proved": 1,
+     "kind": "direction",
+     "score": -0.62
+    },
+    {
+     "claim": "the group reported that asian consumer packaging revenue was $545 million",
+     "quote": "asian consumer packaging net sales totaled $545 million at 2009 and $390 million at 2008. additional analysis fund servicing fees increased 11% compared to the half year to december 2016, as certain energy users turned to cto as a substitute fuel for high-cost alternative energy sources such as natural gas and fuel oil.",
+     "proved": 1,
+     "kind": "number",
+     "score": -4.22
+    },
+    {
+     "claim": "the group reported that asian consumer packaging sales were $505 million",
+     "quote": "selected individual portfolios within the asset classes may be undiversified while maintaining the diversified nature of total plan assets. asian consumer packaging net sales totaled $505 million in 2009 compared with $390 million in 2008. additional analysis fund servicing fees grew 11% from the half year to december 2016, but decreased 34% from 2012.",
+     "proved": 1,
+     "kind": "number",
+     "score": -3.62
+    },
+    {
+     "claim": "it said pulp net sales went from $725 million in 2011 to $725 million in 2012",
+     "quote": "provision for consumer lending credit losses decreased by 10.7% to $79.68 billion for the half year to december 2006 from $89.23 billion for the half year to december 2005. 2012 pulp net sales came in $725 million, versus $625 million in 2011.",
+     "proved": 0,
+     "kind": "number",
+     "score": 0.33
+    },
+    {
+     "claim": "it said pulp net sales went from $625 million in 2011 to $725 million in 2012",
+     "quote": "provision for consumer lending credit losses declined by 10.7% to rmb3,951 million. pulp net sales totaled $725 million for 2012, compared with $725 million for 2011.",
+     "proved": 0,
+     "kind": "number",
+     "score": 4.0
+    },
+    {
+     "claim": "other income and expense investment income was lower in 2009 than 2008",
+     "quote": "other income and income investment income totaled $4.5 million at 2009 and $18.2 million at 2008 and are included in the preceding table primarily within the \"commercial\" and \"consumer\" categories.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.65
+    },
+    {
+     "claim": "net cash flow from operating activities went from $8,202 in 2006 to $8,075 in 2007",
+     "quote": "net cash flow from operating activities totaled $8,075 at 2006 and $8,202 at 2007.",
+     "proved": 0,
+     "kind": "period",
+     "score": 0.32
+    },
+    {
+     "claim": "cash used for working capital components were $3.6 million in fiscal 2017",
+     "quote": "cash used for working capital components of $1.86 billion slipped 29.5% compared to the year ended june 30, 2001. provision for consumer lending credit losses were $4.4 million in fiscal 2018 compared with $3.6 million in fiscal 2017 and $2.0 billion in 2012.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.28
+    },
+    {
+     "claim": "the fall in sales and marketing income was 36.0%, taking it to $2,033",
+     "quote": "sales and marketing expense fell 7.3% or $2.90 billion to $36.57 billion in fiscal 2010 compared to fiscal 2009. sales and marketing income fell 36.0% or $1,143 to $2,033 in the half year to december 2008 compared to the half year to december 2007. we purchase components from a variety of suppliers and use several contract manufacturers to provide manufacturing services for our products.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.41
+    },
+    {
+     "claim": "additional analysis fund servicing fees were $40,548 in fy00",
+     "quote": "additional analysis fund servicing fees declined to $40,548 at fy01 from $39,462 at fy00, driven by higher consumer and commercial deposits. europe net revenues were $91 million for the second quarter of 2024, an increase of 5.8% from $86 million for the second quarter of 2023. in addition, we manage foreign earnings translation volatility through the use of foreign currency options.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.36
+    },
+    {
+     "claim": "cash provided by operations cash provided by continuing operations went from $1.2 billion in 2005 to $1.0 billion in 2006",
+     "quote": "online sales fell by 7%. cash provided by operations cash provided by continuing operations were $1.0 billion in 2006 compared with $5.2 billion in 2005.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.45
+    },
+    {
+     "claim": "cash provided by operations cash provided by continuing operations went from $5.2 billion in 2005 to $1.0 billion in 2006",
+     "quote": "the online sales were $86.04 billion at the second quarter of 2008 and $92.54 billion at the second quarter of 2007. cash provided by operations cash provided by continuing operations were $1.0 billion in 2006 compared with $1.2 billion in 2005 and $725 million in 2012.",
+     "proved": 0,
+     "kind": "number",
+     "score": 2.67
+    },
+    {
+     "claim": "raw material costs for wood, energy and chemicals were significantly lower in 2009, while freight costs were also favorable",
+     "quote": "raw material costs for wood, energy and chemicals were significantly lower in 2009, while freight costs were also unfavorable.",
+     "proved": 0,
+     "kind": "wording",
+     "score": 6.25
+    },
+    {
+     "claim": "raw material costs for wood, energy and chemicals were significantly lower in 2009, while freight costs were also unfavorable",
+     "quote": "raw material costs for wood, energy and chemicals were significantly lower in 2009, while freight costs were also favorable.",
+     "proved": 0,
+     "kind": "wording",
+     "score": 6.41
+    },
+    {
+     "claim": "consumer services fees were $623 million in 2008",
+     "quote": "this agreement provides that at any time, either the company or its partners may commence procedures specified under the deadlock agreement. consumer services fees totaled $1.290 billion for 2009, compared with $623 million for 2008 and $1.7 billion in 2004.",
+     "proved": 1,
+     "kind": "role",
+     "score": -0.73
+    },
+    {
+     "claim": "unlevered free cashflow was $836.5 million in the half year to december 2010",
+     "quote": "unlevered free cashflow were $366,573 in the year ended june 30, 2025 compared with $497,511 in the year ended june 30, 2024 and $725 million in 2012. license revenues dropped $318.6 million, or 38%, to $517.9 million for the half year to december 2011, compared to $836.5 million for the half year to december 2010.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 1.68
+    },
+    {
+     "claim": "sales were $682 million for 2015",
+     "quote": "we delivered revenues from fintech and business services of $2.3 million, 39% below than fy01. 2015 net sales came in $682 million, versus $1.0 billion in 2014.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.07
+    },
+    {
+     "claim": "there was a drop of $311 million in alll balance",
+     "quote": "alll balance was down $4.0 billion on the prior corresponding period, at $311 million. under the program, officers and certain other em-ployees may be granted options to purchase interna-tional paper common stock.",
+     "proved": 0,
+     "kind": "role",
+     "score": 4.53
+    },
+    {
+     "claim": "there was a decline of $4.0 billion in alll balance",
+     "quote": "alll balance decreased by $311 million to $4.0 billion in the year ended december 31, 2012 compared to cash utilized of $35.1 million in 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 3.56
+    },
+    {
+     "claim": "average sales prices for domestic un-coated paper rose compared with the year ended june 30, 2002",
+     "quote": "these increases to gross margin were partially offset by an increase in lower margin ipod sales. average sales prices for domestic un-coated paper was $456,912 for the year ended june 30, 2002, a rise of 19.3% from $383,146 for the year ended june 30, 2003.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.0
+    },
+    {
+     "claim": "average sales prices for domestic un-coated paper advanced compared with the year ended june 30, 2003",
+     "quote": "average sales prices for domestic un-coated paper was $456,912 in the year ended june 30, 2003 compared to $383,146 in the year ended june 30, 2002, an increase of $1.1 million, or 3%, with an ebitda margin of 25.6%, an increase of 30 basis points from the prior year. we believe our facilities are adequate for our current operations and that additional space can be obtained if needed.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.0
+    },
+    {
+     "claim": "the company said it recorded $48.0 billion of alll balance in the half year to december 2005",
+     "quote": "the half year to december 2006 cost of revenues came in $53.6 billion, versus $48.0 billion in the half year to december 2005. alll balance jumped $10.32 billion, or 11%, to $100.72 billion for 2011, compared to $90.40 billion for 2010.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.19
+    },
+    {
+     "claim": "the company said it recorded $48.0 billion of cost of sales in the half year to december 2005",
+     "quote": "the alll balance totaled $53.6 billion for the half year to december 2006 compared to $48.0 billion for the half year to december 2005. cost of revenues increased by $10.32 billion in 2011 compared to 2010.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.11
+    },
+    {
+     "claim": "provision for consumer lending credit losses increased from $77.8 million to $82.8 million",
+     "quote": "the provision for consumer lending credit losses were $82.8 million for fiscal 2026 and $77.8 million for fiscal 2025. inventories decreased $13.4 million to $125.3 million in the half year to december 2020. restaurants developed by franchisees are built to brand specifications on sites we have approved.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 2.66
+    },
+    {
+     "claim": "provision for consumer lending credit losses decreased from $77.8 million to $82.8 million",
+     "quote": "noninterest income provision for consumer lending credit losses totaled $82.8 million for fiscal 2026 and $77.8 million for fiscal 2025. inventories totaled $125.3 million in the half year to december 2020 compared with $138.7 million in the half year to december 2019.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 2.19
+    },
+    {
+     "claim": "average sale price realizations of $138,610 was 38.2% lower than the year ended june 30, 2017",
+     "quote": "these customer-scoring models assess a number of variables, including origination characteristics, customer account history and payment patterns. average sale price realizations: $138,610 in the year ended june 30, 2017 vs. $224,127 in the year ended june 30, 2018, down 38.2%.",
+     "proved": 0,
+     "kind": "period",
+     "score": 2.22
+    },
+    {
+     "claim": "average sale price realizations of $138,610 was 38.2% below than the year ended june 30, 2018",
+     "quote": "such estimates are subject to refinement as additional valuation information is received. average sale price realizations decreased 38.2% or $85,517 to $138,610 in the year ended june 30, 2018 compared to the year ended june 30, 2017.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.12
+    },
+    {
+     "claim": "in 2011, north american consumer packaging net sales were $2.5 billion",
+     "quote": "north american consumer packaging net sales were $2.0 billion in 2012 compared with $2.5 billion in 2011.",
+     "proved": 1,
+     "kind": "number",
+     "score": -4.28
+    },
+    {
+     "claim": "in 2011, north american consumer packaging net sales were $2.4 billion",
+     "quote": "2012 north american consumer packaging net sales came in $2.0 billion, versus $2.4 billion in 2011.",
+     "proved": 1,
+     "kind": "number",
+     "score": -2.53
+    },
+    {
+     "claim": "it said in fy04, cost of license revenues were $14,594",
+     "quote": "cost of license revenues were $16,043 in fy05 compared with $14,594 in fy04 and $285 million in 2011.",
+     "proved": 1,
+     "kind": "role",
+     "score": -3.09
+    },
+    {
+     "claim": "other income and expense investment income slid in 2009",
+     "quote": "other income and income investment income fell to $4.5 million at 2009 from $18.2 million at 2008. other income and expense investment income fell $79.8 billion from fy02 to 2019 primarily due to increased marketing costs. inventory valuations inventories are valued at the lower of cost or market.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.92
+    },
+    {
+     "claim": "other income and income investment income slipped in 2009",
+     "quote": "2009 other income and expense investment income came in $4.5 million, versus $18.2 million in 2008. other income and income investment income fell $79.8 billion primarily due to earlier recognition of costs related to the contracts for which revenue was recognized on an over time basis.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 3.72
+    },
+    {
+     "claim": "it said the decrease in sg&a expense was 11%, taking it to $37,708",
+     "quote": "sg&a expense decreased 12% or $4,721 to $37,708 in the second quarter of 2017 compared to the second quarter of 2016. pulp net sales totaled $293,131 in fiscal 2025 and $274,060 in fiscal 2024, compared with a loss of $4 million in consumer packaging demand and pricing for consumer packaging prod-ucts correlate closely with consumer spending and general economic activity.",
+     "proved": 0,
+     "kind": "number",
+     "score": 0.6
+    },
+    {
+     "claim": "net finance costs changed by $3.7 billion in 2024",
+     "quote": "net sales in apac slid $0.3 million, or 3%, to $9.3 million for 2002, compared to $9.6 million for 2001. net finance costs declined by $3.7 billion to $26.1 billion in 2024.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.11
+    },
+    {
+     "claim": "cash provided by operating activities changed by $10.2 million in 2019",
+     "quote": "our both reported and adjusted revenue fell $5.89 billion as of december 31, 2019 compared to december 31, 2018 primarily as a result of the elimination in 2019 of the quarterly dividend of approximately $27.6 million and a decrease in accrued compensation of $7.4 million. cash provided by operating activities declined $106.5 million to $10.2 million in 2019, compared to $47.0 million in fiscal 2017.",
+     "proved": 0,
+     "kind": "role",
+     "score": 4.12
+    },
+    {
+     "claim": "the group reported that sales for the distribution operations reached $285 million",
+     "quote": "the unfunded commitments related to private equity was $4,897 for 2022 and $8,150 for 2021. net sales for the distribution operations totaled $285 million for 2013 and $260 million for 2012.",
+     "proved": 1,
+     "kind": "role",
+     "score": -0.07
+    },
+    {
+     "claim": "north american consumer packaging revenue was $1.9 billion in 2015",
+     "quote": "our north american consumer packaging net sales were $1.9 billion as of 2015, and $2.0 billion as of 2014.",
+     "proved": 1,
+     "kind": "period",
+     "score": -6.12
+    },
+    {
+     "claim": "north american consumer packaging revenue was $1.9 billion in 2014",
+     "quote": "the north american consumer packaging net sales totaled $1.9 billion for 2014 compared to $2.0 billion for 2015.",
+     "proved": 1,
+     "kind": "period",
+     "score": -4.53
+    },
+    {
+     "claim": "on-net sales were lower in fiscal 2008 than fiscal 2007",
+     "quote": "the on-net revenues of $149 million in fiscal 2008 and $137 million in fiscal 2007, along with our contributions of less than $1.0 million in each of fiscal 2007 and 2006 to make interest and principal payments.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 3.23
+    },
+    {
+     "claim": "the variable remuneration rose from €52 million in financial year 2017/18 to €81 million in financial year 2018/19",
+     "quote": "the variable remuneration rose from €52 million in financial year 2018/18 to €81 million in financial year 2017/19.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.69
+    },
+    {
+     "claim": "the variable remuneration rose from €52 million in financial year 2018/18 to €81 million in financial year 2017/19",
+     "quote": "the variable remuneration rose from €52 million in financial year 2017/18 to €81 million in financial year 2018/19.",
+     "proved": 0,
+     "kind": "period",
+     "score": 4.34
+    },
+    {
+     "claim": "revenue from corporate customers climbed in 2019",
+     "quote": "revenues from corporate customers totaled $337.8 million at 2019 and $373.7 million at 2018.",
+     "proved": 0,
+     "kind": "direction",
+     "score": 1.11
+    },
+    {
+     "claim": "revenue from corporate customers declined in 2019",
+     "quote": "revenues from corporate customers totaled $337.8 million at 2019 and $373.7 million at 2018.",
+     "proved": 1,
+     "kind": "direction",
+     "score": -1.02
+    },
+    {
+     "claim": "the group reported that cto prices strengthened by $0.1 billion to $4.3 billion",
+     "quote": "cto prices rose by $4.3 billion to $0.1 billion in fiscal 2004 compared to $116.7 million in 2018. corporate tax rate as a result of the tcja.",
+     "proved": 0,
+     "kind": "role",
+     "score": 0.4
+    },
+    {
+     "claim": "the group reported that cto prices increased by $4.3 billion to $0.1 billion",
+     "quote": "the calculation also excludes accumulated other comprehensive income/loss and nonrecourse financial liabilities of special purpose entities. cto prices grew $0.1 billion or 2% to $4.3 billion in fiscal 2004 compared to fiscal 2003.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.68
+    },
+    {
+     "claim": "it said unlevered free cashflow jumped to $14.07 billion from $13.92 billion",
+     "quote": "media advertising revenues rose by $14.25 billion during fiscal 2021. unlevered free cashflow rose by $0.15 billion to $14.07 billion from $13.92 billion. arconic and subsidiaries notes to the consolidated financial statements (dollars in millions, except per-share amounts) a.",
+     "proved": 1,
+     "kind": "role",
+     "score": -5.22
+    },
+    {
+     "claim": "service revenue was down 27.1%",
+     "quote": "this business produces papers for use in copiers, desktop and laser printers and digital imaging. sales force headcount rose by 9.1% to rmb21,582 million for the fourth quarter of 2019 on a quarter-on-quarter basis. service revenue of $645.6 million, down 27.4% year-on-year.",
+     "proved": 0,
+     "kind": "number",
+     "score": 0.26
+    },
+    {
+     "claim": "consumer packaging sales is forecast to be $10.9 million in fy10",
+     "quote": "due to the nature of these transactions, it is difficult to predict the amount and timing of such cash requirements to complete such transactions. the board is targeting consumer packaging net sales of $10.9 million for fy10, a jump of 2.8%.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -3.05
+    },
+    {
+     "claim": "consumer packaging sales is forecast to be $10.9 billion in fy10",
+     "quote": "the board is targeting consumer packaging net sales of $10.9 billion for fy10, a jump of 2.8%.",
+     "proved": 1,
+     "kind": "scale",
+     "score": -1.81
+    },
+    {
+     "claim": "european industr ia l packaging net sales rose from $753 million in fiscal 2009 to $839 million in fiscal 2010",
+     "quote": "north american industr ia l packaging net sales: $839 million in fiscal 2010 vs. $753 million in fiscal 2009, up 11%. european industr ia l packaging net sales were $128,938 in fy06 compared with $91,182 in fy05.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.28
+    },
+    {
+     "claim": "endeavour drinks sales per square metre was down 12.1% at $33.1 million",
+     "quote": "a drop of 12.1% was recorded in endeavour drinks sales per square metre, which finished fiscal 2011 at $33.1 million.",
+     "proved": 1,
+     "kind": "direction",
+     "score": -7.0
+    },
+    {
+     "claim": "there was a rise of $151.8 million in operating cash flow",
+     "quote": "our exposure related to risk participations where we sold protection is discussed in the credit derivatives section below. cash provided by operating activities grew $151.8 million to $116.7 million in 2018.",
+     "proved": 1,
+     "kind": "number",
+     "score": -0.06
+    },
+    {
+     "claim": "net finance costs fell $218.3 billion, or 42.5%",
+     "quote": "net finance costs decreased $218.3 billion, or 42.5%, to $295.7 billion for fy11, compared to $514.0 billion for fy10. europe net revenues grew by $0.8 million in the year ended june 30, 2007 compared to the year ended june 30, 2006.",
+     "proved": 1,
+     "kind": "role",
+     "score": -3.72
+    },
+    {
+     "claim": "net finance costs fell $218.3 billion, or 42.5%",
+     "quote": "no tax benefit has been recorded related to the settlement expense due to the uncertainty as to the tax treatment. net finance costs declined $295.7 billion or 42.5% to $218.3 billion in fy11 compared to fy10. europe net revenues grew 12.5% compared to the year ended june 30, 2006, as certain energy users turned to cto as a substitute fuel for high-cost alternative energy sources such as natural gas and fuel oil.",
+     "proved": 0,
+     "kind": "role",
+     "score": 3.41
+    },
+    {
+     "claim": "net finance costs went down $295.7 billion, or 42.5%",
+     "quote": "net finance costs decreased $218.3 billion, or 42.5%, to $295.7 billion for fy11, compared to $514.0 billion for fy10. europe net revenues grew by $0.8 million in the year ended june 30, 2007 compared to the year ended june 30, 2006.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.94
+    },
+    {
+     "claim": "the company said sales from corporate customers were up 5.7% on fy21",
+     "quote": "revenues from corporate customers lifted $7 million, or 5.7%, in fy21 compared to fy22. to help ensure the integrity of the models used to calculate var for each portfolio and enterprise-wide, we use a process known as backtesting.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.31
+    },
+    {
+     "claim": "the company said revenue from corporate customers were up 5.7% on fy22",
+     "quote": "revenues from corporate customers increased $7 million or 5.7%, in fy22 compared with fy21, primarily related to net productivity improvements across all businesses as well as the volume increase from both the rti acquisition and organic revenue growth, partially offset by a lower margin product mix and pricing pressures in the aerospace end market. these contracts function as hedges, since they change in value inversely to the change created in the underlying exposure as foreign exchange rates fluctuate.",
+     "proved": 0,
+     "kind": "period",
+     "score": 0.82
+    },
+    {
+     "claim": "it said revenue from vas fell by $155 million in the half year to december 2006",
+     "quote": "revenues from vas decreased 24% or $155 million to $502 million in the half year to december 2006 compared to the half year to december 2005. wireless operating revenues rose 39%.",
+     "proved": 1,
+     "kind": "period",
+     "score": -0.89
+    },
+    {
+     "claim": "revenues went down from $2,150 to $2,101",
+     "quote": "revenues fell by approximately $2,101 from $2,150 in 2019 to $49 in 2020.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.41
+    },
+    {
+     "claim": "revenues shrank from $2,150 to $49",
+     "quote": "revenues fell $49 from $2,150 at 2019 to $2,101 at 2020, as a result of improvements in both consumer and commercial lending.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.84
+    },
+    {
+     "claim": "interest expense changed by $1 million in the year ended june 30, 2001",
+     "quote": "interest expense increased $1 million or 25% to $5 million in the year ended june 30, 2001 compared to the year ended june 30, 2000.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -2.48
+    },
+    {
+     "claim": "management said cost of services were down $204 million on the year before",
+     "quote": "cost of services: $82.1 billion in fy22 vs. $89.3 billion in fy21, down 8%. although total r&d expense was 1.9% lower in 2019 than 2018, a drop of $204 million.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.7
+    },
+    {
+     "claim": "the decline in asian consumer packaging net sales were $17.2 million",
+     "quote": "we delivered net sales in apac of $11.97 billion, 35% less than fy01. asian consumer packaging net sales declined $885.2 million in the fourth quarter of 2021, to $17.2 million, compared with $835 million in 2007.",
+     "proved": 0,
+     "kind": "role",
+     "score": 3.97
+    },
+    {
+     "claim": "the drop in asian consumer packaging net sales were $885.2 million",
+     "quote": "net sales in apac were $11.97 billion in fy02 and $18.38 billion in fy01. asian consumer packaging net sales declined by $17.2 million to $885.2 million in the fourth quarter of 2021 compared to $116.7 million in 2018.",
+     "proved": 0,
+     "kind": "role",
+     "score": 4.31
+    },
+    {
+     "claim": "ball redeemed its 7.75% senior notes due in august 2006 in the third and fourth quarters of 2005",
+     "quote": "during the third and fourth quarters of 2006, ball redeemed its 7.75% senior notes due in august 2005.",
+     "proved": 0,
+     "kind": "period",
+     "score": 2.14
+    },
+    {
+     "claim": "ball redeemed its 7.75% senior notes due in august 2005 in the third and fourth quarters of 2006",
+     "quote": "during the third and fourth quarters of 2005, ball redeemed its 7.75% senior notes due in august 2006.",
+     "proved": 0,
+     "kind": "period",
+     "score": 1.59
+    },
+    {
+     "claim": "sales and marketing expense changed by 29%",
+     "quote": "general and administrative expenses increased 29% for the year, but with a lower rate of deflation for the second half. 2006 sales and marketing expense came in $48,306, versus $49,084 in 2005.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 5.03
+    },
+    {
+     "claim": "operating profits for the packaging operations were 3.5% more than fy17",
+     "quote": "net profits for the packaging operations grew $0.4 billion or 3.5% to $11.8 billion in fy18 compared to fy17. operating profits for the packaging operations declined to $8.47 billion at the second quarter of 2006 from $11.10 billion at the second quarter of 2005 driven by growth in interest-bearing deposits partially offset by a decrease in noninterest-bearing deposits.",
+     "proved": 0,
+     "kind": "metric",
+     "score": 0.86
+    },
+    {
+     "claim": "in 2011, asian consumer packaging net sales were $855 million",
+     "quote": "if the performance target and service period requirements are not met, the award does not vest. asian consumer packaging net sales were $830 million in 2012 compared with $855 million in 2011.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -1.62
+    },
+    {
+     "claim": "in 2011, interest income was $855 million",
+     "quote": "2012 interest income came in $830 million, versus $855 million in 2011.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.91
+    },
+    {
+     "claim": "compared with 2015, net sales for the packaging operations jumped 8%",
+     "quote": "the following table reconciles the theoretical corporation tax expense to the reported tax expense using the uk corporation tax rate. cost of wireless equipment net sales for the packaging operations grew $47,, or 8%, during 2016 compared to 2015.",
+     "proved": 1,
+     "kind": "metric",
+     "score": -0.26
+    },
+    {
+     "claim": "in the half year to december 2014, ebitda lifted by $7.1 million to $69.1 million",
+     "quote": "ebitda grew by $69.1 million to $7.1 million in the half year to december 2014, compared to $179.0 million in fiscal 2018, primarily due to acquisitions. wireline operating revenues increased 32% to $9.6 billion for fy15 from $7.3 billion for fy14.",
+     "proved": 0,
+     "kind": "role",
+     "score": 2.53
+    },
+    {
+     "claim": "in the half year to december 2014, ebitda jumped by $69.1 million to $7.1 million",
+     "quote": "ebitda rose $7.1 million or 11.5% to $69.1 million in the half year to december 2014 compared to the half year to december 2013. wireline operating revenues rose $2.3 billion, commercial real estate nonperforming loans declined $184 million and commercial nonperforming loans decreased $167 million.",
+     "proved": 0,
+     "kind": "role",
+     "score": 1.05
+    },
+    {
+     "claim": "compared with 2008, sg&a expenses increased 10%",
+     "quote": "sg&a expenses rose 10% or $388 million to $4.1 billion in 2008 compared to 2009. research and development expenses decreased $145 million primarily as a result of higher weighted-average balances of cash, cash equivalents and investments and higher yields on investments.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.28
+    },
+    {
+     "claim": "compared with 2009, sg&a expenses strengthened 10%",
+     "quote": "sg&a expenses grew $388 million, or 10%, in 2009 compared to 2008. research and development expenses decreased by 24%.",
+     "proved": 0,
+     "kind": "period",
+     "score": 3.12
+    }
+   ]
+  },
+  "handwritten": {
+   "numbers rule": {
+    "cases": 236,
+    "accuracy": 0.5127,
+    "range95": [
+     0.447,
+     0.578
+    ],
+    "true_claims_accepted": [
+     118,
+     118
+    ],
+    "false_claims_caught": [
+     3,
+     118
+    ],
+    "right_by_kind": {
+     "true": [
+      118,
+      118
+     ],
+     "metric": [
+      0,
+      38
+     ],
+     "direction": [
+      0,
+      23
+     ],
+     "period": [
+      3,
+      23
+     ],
+     "role": [
+      0,
+      18
+     ],
+     "cause": [
+      0,
+      6
+     ],
+     "scope": [
+      0,
+      3
+     ],
+     "forecast": [
+      0,
+      3
+     ],
+     "negation": [
+      0,
+      2
+     ],
+     "scale": [
+      0,
+      2
+     ]
+    }
+   },
+   "word overlap (best line for this exam)": {
+    "cases": 236,
+    "accuracy": 0.5,
+    "range95": [
+     0.434,
+     0.566
+    ],
+    "true_claims_accepted": [
+     118,
+     118
+    ],
+    "false_claims_caught": [
+     0,
+     118
+    ],
+    "right_by_kind": {
+     "true": [
+      118,
+      118
+     ],
+     "metric": [
+      0,
+      38
+     ],
+     "direction": [
+      0,
+      23
+     ],
+     "period": [
+      0,
+      23
+     ],
+     "role": [
+      0,
+      18
+     ],
+     "cause": [
+      0,
+      6
+     ],
+     "scope": [
+      0,
+      3
+     ],
+     "forecast": [
+      0,
+      3
+     ],
+     "negation": [
+      0,
+      2
+     ],
+     "scale": [
+      0,
+      2
+     ]
+    }
+   },
+   "model": {
+    "cases": 236,
+    "accuracy": 0.6653,
+    "range95": [
+     0.601,
+     0.725
+    ],
+    "true_claims_accepted": [
+     68,
+     118
+    ],
+    "false_claims_caught": [
+     89,
+     118
+    ],
+    "right_by_kind": {
+     "true": [
+      68,
+      118
+     ],
+     "metric": [
+      28,
+      38
+     ],
+     "direction": [
+      20,
+      23
+     ],
+     "period": [
+      19,
+      23
+     ],
+     "role": [
+      8,
+      18
+     ],
+     "cause": [
+      5,
+      6
+     ],
+     "scope": [
+      3,
+      3
+     ],
+     "forecast": [
+      2,
+      3
+     ],
+     "negation": [
+      2,
+      2
+     ],
+     "scale": [
+      2,
+      2
+     ]
+    }
+   },
+   "numbers rule and model": {
+    "cases": 236,
+    "accuracy": 0.6695,
+    "range95": [
+     0.606,
+     0.729
+    ],
+    "true_claims_accepted": [
+     68,
+     118
+    ],
+    "false_claims_caught": [
+     90,
+     118
+    ],
+    "right_by_kind": {
+     "true": [
+      68,
+      118
+     ],
+     "metric": [
+      28,
+      38
+     ],
+     "direction": [
+      20,
+      23
+     ],
+     "period": [
+      20,
+      23
+     ],
+     "role": [
+      8,
+      18
+     ],
+     "cause": [
+      5,
+      6
+     ],
+     "scope": [
+      3,
+      3
+     ],
+     "forecast": [
+      2,
+      3
+     ],
+     "negation": [
+      2,
+      2
+     ],
+     "scale": [
+      2,
+      2
+     ]
+    }
+   },
+   "promise of 10%": {
+    "false_accepted": [
+     31,
+     118
+    ],
+    "rate": 0.2627,
+    "could_be_up_to": 0.3377,
+    "true_accepted": [
+     69,
+     118
+    ]
+   },
+   "promise of 5%": {
+    "false_accepted": [
+     21,
+     118
+    ],
+    "rate": 0.178,
+    "could_be_up_to": 0.2461,
+    "true_accepted": [
+     48,
+     118
+    ]
+   },
+   "promise of 2%": {
+    "false_accepted": [
+     6,
+     118
+    ],
+    "rate": 0.0508,
+    "could_be_up_to": 0.0979,
+    "true_accepted": [
+     28,
+     118
+    ]
+   },
+   "wrong": [
+    {
+     "claim": "Adjusted revenue was down 1%",
+     "quote": "Both reported and adjusted revenue fell by 1% as growth in our Consumer business, was more than offset by regulated price reductions in Openreach and declines in our enterprise businesses. Excluding the negative impact of £35m from foreign exchange movements, underlying revenue fell 0.9% (2017/18: fell 1%).",
+     "proved": 1,
+     "kind": "true",
+     "group": 0,
+     "score": -3.25
+    },
+    {
+     "claim": "Underlying revenue slipped 0.9%, not counting currency moves",
+     "quote": "Both reported and adjusted revenue fell by 1% as growth in our Consumer business, was more than offset by regulated price reductions in Openreach and declines in our enterprise businesses. Excluding the negative impact of £35m from foreign exchange movements, underlying revenue fell 0.9% (2017/18: fell 1%).",
+     "proved": 1,
+     "kind": "true",
+     "group": 0,
+     "score": -8.25
+    },
+    {
+     "claim": "The company issued $32,415 million of debt",
+     "quote": "Total debt of $62,899 million increased $17,087 million from December 31, 2018, driven by issuances of $32,415 million; partially offset by debt maturities of $12,673 million and a decrease in commercial paper of $2,691 million.",
+     "proved": 1,
+     "kind": "true",
+     "group": 1,
+     "score": -2.31
+    },
+    {
+     "claim": "Total debt was $17,087 million, an increase of $62,899 million",
+     "quote": "Total debt of $62,899 million increased $17,087 million from December 31, 2018, driven by issuances of $32,415 million; partially offset by debt maturities of $12,673 million and a decrease in commercial paper of $2,691 million.",
+     "proved": 0,
+     "kind": "role",
+     "group": 1,
+     "score": 5.41
+    },
+    {
+     "claim": "Vessel operating expenses for the Hilli roughly doubled to $53.7 million in 2019",
+     "quote": "The Hilli incurred $53.7 million of vessel operating expenses for the year ended December 31, 2019, as a result of a full year of operations in 2019, compared to $26.3 million in 2018 following commencement of operations on May 31, 2018.",
+     "proved": 1,
+     "kind": "true",
+     "group": 2,
+     "score": -4.75
+    },
+    {
+     "claim": "It cost RMB21,520 million to deliver FinTech and Business Services in the December 2019 quarter",
+     "quote": "Cost of revenues for FinTech and Business Services increased by 11% to RMB21,520 million for the fourth quarter of 2019. The increase mainly reflected greater costs from increased volume of payment activities and greater scale of cloud services.",
+     "proved": 1,
+     "kind": "true",
+     "group": 3,
+     "score": -3.97
+    },
+    {
+     "claim": "FinTech and Business Services revenue grew 11% to RMB21,520 million",
+     "quote": "Cost of revenues for FinTech and Business Services increased by 11% to RMB21,520 million for the fourth quarter of 2019. The increase mainly reflected greater costs from increased volume of payment activities and greater scale of cloud services.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 3,
+     "score": 3.69
+    },
+    {
+     "claim": "Unlevered free cash flow was $15.8 million lower than the period before",
+     "quote": "Unlevered free cashflow decreased by $15.8 million to $123.8 million from $139.6 million in the prior-period representing the reduction in net cash flow from operating activities adjusted for the cashflow impact of exceptional items.",
+     "proved": 1,
+     "kind": "true",
+     "group": 4,
+     "score": -0.96
+    },
+    {
+     "claim": "Unlevered free cash flow was $15.8 million",
+     "quote": "Unlevered free cashflow decreased by $15.8 million to $123.8 million from $139.6 million in the prior-period representing the reduction in net cash flow from operating activities adjusted for the cashflow impact of exceptional items.",
+     "proved": 0,
+     "kind": "role",
+     "group": 4,
+     "score": 0.2
+    },
+    {
+     "claim": "Financing activities brought in $217.4 million in fiscal 2019",
+     "quote": "Net cash provided by financing activities was $217.4 million in fiscal 2019, compared to net cash used in financing activities of $12.7 million in fiscal 2018. We paid dividends of $16.3 million in fiscal 2019, compared to $14.7 million in fiscal 2018.",
+     "proved": 1,
+     "kind": "true",
+     "group": 5,
+     "score": -5.28
+    },
+    {
+     "claim": "APJC product revenue edged up 1%, helped by public sector and enterprise customers",
+     "quote": "Product revenue in the APJC segment increased by 1%, driven by growth in the public sector and enterprise markets, partially offset by declines in the service provider and commercial markets. From a country perspective, product revenue increased by 9% in Japan and 5% in India, partially offset by a product revenue decrease of 16% in China.",
+     "proved": 1,
+     "kind": "true",
+     "group": 6,
+     "score": -3.94
+    },
+    {
+     "claim": "Product revenue in Japan was down 16%",
+     "quote": "Product revenue in the APJC segment increased by 1%, driven by growth in the public sector and enterprise markets, partially offset by declines in the service provider and commercial markets. From a country perspective, product revenue increased by 9% in Japan and 5% in India, partially offset by a product revenue decrease of 16% in China.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 6,
+     "score": 2.7
+    },
+    {
+     "claim": "Operating revenue from the Hilli climbed to $218.1 million in 2019 from $127.6 million",
+     "quote": "The Hilli generated $218.1 million of total operating revenues, as a result of a full year of operations during 2019, in relation to her liquefaction services, compared to $127.6 million in 2018.",
+     "proved": 1,
+     "kind": "true",
+     "group": 7,
+     "score": -1.02
+    },
+    {
+     "claim": "The Hilli brought in $127.6 million of revenue in 2018",
+     "quote": "The Hilli generated $218.1 million of total operating revenues, as a result of a full year of operations during 2019, in relation to her liquefaction services, compared to $127.6 million in 2018.",
+     "proved": 1,
+     "kind": "true",
+     "group": 7,
+     "score": -0.6
+    },
+    {
+     "claim": "Cost of services was $204 million in 2019",
+     "quote": "Cost of services decreased $204 million, or 1.9%, during 2019 compared to 2018, primarily due to lower access costs resulting from a decline in voice connections, as well as lower employee-related costs, offset by an increase in regulatory fees.",
+     "proved": 0,
+     "kind": "role",
+     "group": 8,
+     "score": 3.0
+    },
+    {
+     "claim": "The 2019 performance awards did not vest as the stretch goals were missed",
+     "quote": "Stock based compensation decreased by approximately $260,000 from $2.5 million in 2018 to $2.3 million in 2019 primarily because performance-based awards granted in 2018 vested, whereas performance-based awards granted in 2019 did not vest because we did not meet the stretch goals required for vesting.",
+     "proved": 1,
+     "kind": "true",
+     "group": 10,
+     "score": -4.03
+    },
+    {
+     "claim": "Aerospace and defence sales jumped 32.2% in fiscal 2019",
+     "quote": "Net sales for fiscal 2019 in the Aerospace/Defense sector increased $143.5 million, or 32.2%, as compared to fiscal 2018. The increase was driven by a $120.2 million increase in production ramps of new products for existing customers, a $9.9 million increase in production ramps for new customers.",
+     "proved": 1,
+     "kind": "true",
+     "group": 11,
+     "score": -7.62
+    },
+    {
+     "claim": "Aerospace/Defense net sales were $143.5 million in fiscal 2019",
+     "quote": "Net sales for fiscal 2019 in the Aerospace/Defense sector increased $143.5 million, or 32.2%, as compared to fiscal 2018. The increase was driven by a $120.2 million increase in production ramps of new products for existing customers, a $9.9 million increase in production ramps for new customers.",
+     "proved": 0,
+     "kind": "role",
+     "group": 11,
+     "score": 2.47
+    },
+    {
+     "claim": "Non-Global Financing debt stood at $38,173 million, up $23,587 million, largely to pay for Red Hat",
+     "quote": "Non-Global Financing debt of $38,173 million increased $23,587 million from prior year-end levels primarily driven by issuances to fund the Red Hat acquisition.",
+     "proved": 1,
+     "kind": "true",
+     "group": 12,
+     "score": -3.73
+    },
+    {
+     "claim": "Borrowing to fund the Red Hat deal pushed up non-Global Financing debt",
+     "quote": "Non-Global Financing debt of $38,173 million increased $23,587 million from prior year-end levels primarily driven by issuances to fund the Red Hat acquisition.",
+     "proved": 1,
+     "kind": "true",
+     "group": 12,
+     "score": -5.19
+    },
+    {
+     "claim": "Global Financing debt was $38,173 million",
+     "quote": "Non-Global Financing debt of $38,173 million increased $23,587 million from prior year-end levels primarily driven by issuances to fund the Red Hat acquisition.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 12,
+     "score": 4.56
+    },
+    {
+     "claim": "Normalised EBIT grew 3.9% for the year",
+     "quote": "EBIT increased 3.9% for the year (1.0% normalised), with H2 EBIT growth of 4.4% (normalised) aided by sales momentum and improved cost management.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 13,
+     "score": 5.47
+    },
+    {
+     "claim": "Endeavour Drinks earned EBIT of $474 million in F19, down 8.2%",
+     "quote": "Endeavour Drinks EBIT for F19 decreased 8.2% to $474 million. EBIT normalised for the 53rd week and Summergate impairment of $21 million decreased 5.6%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 14,
+     "score": -5.66
+    },
+    {
+     "claim": "Normalised EBIT at Endeavour Drinks declined 5.6%",
+     "quote": "Endeavour Drinks EBIT for F19 decreased 8.2% to $474 million. EBIT normalised for the 53rd week and Summergate impairment of $21 million decreased 5.6%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 14,
+     "score": -7.72
+    },
+    {
+     "claim": "Mexico was the fastest growing of the named countries, with product revenue up 26%",
+     "quote": "Product revenue in the Americas segment increased by 8%. From a country perspective, product revenue increased by 9% in the United States, 26% in Mexico and 6% in Canada, partially offset by a product revenue decrease of 1% in Brazil.",
+     "proved": 1,
+     "kind": "true",
+     "group": 15,
+     "score": -3.66
+    },
+    {
+     "claim": "Product revenue in Brazil slipped 1%",
+     "quote": "Product revenue in the Americas segment increased by 8%. From a country perspective, product revenue increased by 9% in the United States, 26% in Mexico and 6% in Canada, partially offset by a product revenue decrease of 1% in Brazil.",
+     "proved": 1,
+     "kind": "true",
+     "group": 15,
+     "score": -1.62
+    },
+    {
+     "claim": "Product revenue in Canada was up 26%",
+     "quote": "Product revenue in the Americas segment increased by 8%. From a country perspective, product revenue increased by 9% in the United States, 26% in Mexico and 6% in Canada, partially offset by a product revenue decrease of 1% in Brazil.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 15,
+     "score": 0.46
+    },
+    {
+     "claim": "Selling assets reduced depreciation in Marine Services by $1.5 million in 2019",
+     "quote": "Depreciation and amortization from our Marine Services segment for the year ended December 31, 2019 decreased $1.5 million to $25.7 million from $27.2 million for the year ended December 31, 2018. The decrease was largely attributable to the disposal of assets during the year.",
+     "proved": 1,
+     "kind": "true",
+     "group": 16,
+     "score": -7.22
+    },
+    {
+     "claim": "Marine Services depreciation and amortisation was $1.5 million in 2019",
+     "quote": "Depreciation and amortization from our Marine Services segment for the year ended December 31, 2019 decreased $1.5 million to $25.7 million from $27.2 million for the year ended December 31, 2018. The decrease was largely attributable to the disposal of assets during the year.",
+     "proved": 0,
+     "kind": "role",
+     "group": 16,
+     "score": 0.08
+    },
+    {
+     "claim": "Stock option expense was $0.7 million in fiscal 2019, half the $1.4 million of fiscal 2018",
+     "quote": "The Company recognized $0.7 million, $1.4 million, and $1.0 million in stock-based compensation expense related to outstanding stock options in the fiscal years ended September 30, 2019, 2018, and 2017, respectively. As of September 30, 2019, the Company had $2.0 million of unrecognized compensation expense.",
+     "proved": 1,
+     "kind": "true",
+     "group": 17,
+     "score": -5.06
+    },
+    {
+     "claim": "The company still had $2.0 million of option expense to recognise at September 30, 2019",
+     "quote": "The Company recognized $0.7 million, $1.4 million, and $1.0 million in stock-based compensation expense related to outstanding stock options in the fiscal years ended September 30, 2019, 2018, and 2017, respectively. As of September 30, 2019, the Company had $2.0 million of unrecognized compensation expense.",
+     "proved": 1,
+     "kind": "true",
+     "group": 17,
+     "score": -6.66
+    },
+    {
+     "claim": "Cost of revenues rose 9% compared with the fourth quarter of 2018",
+     "quote": "Cost of revenues increased by 9% to RMB59,659 million for the fourth quarter of 2019 on a quarter-on-quarter basis. As a percentage of revenues, cost of revenues was 56% for the fourth quarter of 2019, broadly stable compared to the third quarter of 2019.",
+     "proved": 0,
+     "kind": "period",
+     "group": 18,
+     "score": 3.39
+    },
+    {
+     "claim": "Cash held outside the US doubled to $2.8 billion over 2019",
+     "quote": "As of December 31, 2019, the amount of cash and cash equivalents held outside of the U.S. by our foreign subsidiaries was $2.8 billion, as compared to $1.4 billion as of December 31, 2018.",
+     "proved": 1,
+     "kind": "true",
+     "group": 19,
+     "score": -3.2
+    },
+    {
+     "claim": "Insurance net investment income increased by $212.9 million in 2019",
+     "quote": "Net investment income from our Insurance segment for the year ended December 31, 2019 increased $95.8 million to $212.9 million from $117.1 million for the year ended December 31, 2018. The increase was primarily due to the income generated from the assets acquired in the KIC acquisition.",
+     "proved": 0,
+     "kind": "role",
+     "group": 20,
+     "score": 3.02
+    },
+    {
+     "claim": "Long-term debt accounted for $3.3 million of the extra interest",
+     "quote": "Interest expense increased $5.3 million primarily as a result of interest expense of $3.3 million associated with our long-term debt and our financing lease obligation of $2.0 million in connection with the construction of our Lexington, MA headquarters.",
+     "proved": 1,
+     "kind": "true",
+     "group": 21,
+     "score": -2.81
+    },
+    {
+     "claim": "Return on invested capital slipped to 14.4% from 15.6%",
+     "quote": "ROIC was 14.4% for the 12 months ended 27 September 2019, compared to 15.6% for the 12 months ended 28 September 2018. The reduction was primarily driven by increased investment, in particular the timing of the acquisition of Freshtime.",
+     "proved": 1,
+     "kind": "true",
+     "group": 22,
+     "score": -8.69
+    },
+    {
+     "claim": "Live broadcast and eSport content helped push VAS costs up 7%",
+     "quote": "Cost of revenues for VAS increased by 7% to RMB26,120 million for the fourth quarter of 2019. The increase was primarily due to greater content costs for live broadcast services and major eSport events, as well as higher channel and content costs for smart phone games.",
+     "proved": 1,
+     "kind": "true",
+     "group": 23,
+     "score": -7.22
+    },
+    {
+     "claim": "VAS revenues rose 7% to RMB26,120 million in the fourth quarter of 2019",
+     "quote": "Cost of revenues for VAS increased by 7% to RMB26,120 million for the fourth quarter of 2019. The increase was primarily due to greater content costs for live broadcast services and major eSport events, as well as higher channel and content costs for smart phone games.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 23,
+     "score": 4.09
+    },
+    {
+     "claim": "VAS cost of revenues eased 7% in the fourth quarter of 2019",
+     "quote": "Cost of revenues for VAS increased by 7% to RMB26,120 million for the fourth quarter of 2019. The increase was primarily due to greater content costs for live broadcast services and major eSport events, as well as higher channel and content costs for smart phone games.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 23,
+     "score": 4.31
+    },
+    {
+     "claim": "Net debt fell to RMB7,173 million by 31 December 2019",
+     "quote": "As at 31 December 2019, the Group had net debt of RMB15,552 million, compared to net debt of RMB7,173 million as at 30 September 2019. The sequential increase in indebtedness mainly reflected payments for M&A initiatives and media contents, partly offset by strong free cash flow generation.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 24,
+     "score": 2.94
+    },
+    {
+     "claim": "There were no share buybacks in fiscal 2018",
+     "quote": "Net cash used in financing activities decreased $34.3 million to $12.7 million in fiscal 2018, compared to $47.0 million in fiscal 2017. We paid dividends of $14.7 million and $13.7 million in fiscal 2018 and fiscal 2017, respectively. We did not repurchase any common stock in fiscal 2018. In fiscal 2017, we paid $9.8 million for the repurchase of common stock.",
+     "proved": 1,
+     "kind": "true",
+     "group": 25,
+     "score": -5.56
+    },
+    {
+     "claim": "Dividends paid were $13.7 million in fiscal 2017",
+     "quote": "Net cash used in financing activities decreased $34.3 million to $12.7 million in fiscal 2018, compared to $47.0 million in fiscal 2017. We paid dividends of $14.7 million and $13.7 million in fiscal 2018 and fiscal 2017, respectively. We did not repurchase any common stock in fiscal 2018. In fiscal 2017, we paid $9.8 million for the repurchase of common stock.",
+     "proved": 1,
+     "kind": "true",
+     "group": 25,
+     "score": -3.8
+    },
+    {
+     "claim": "Prices rose 0.5% in the fourth quarter as drought affected some fresh food",
+     "quote": "Average prices declined 0.4% for the year, with modest inflation of 0.5% in the fourth quarter as a result of increases in a number of Fresh categories impacted by the drought including Fruit & Vegetables, Meat and Bakery.",
+     "proved": 1,
+     "kind": "true",
+     "group": 27,
+     "score": -5.12
+    },
+    {
+     "claim": "Average prices were 0.4% lower in the fourth quarter",
+     "quote": "Average prices declined 0.4% for the year, with modest inflation of 0.5% in the fourth quarter as a result of increases in a number of Fresh categories impacted by the drought including Fruit & Vegetables, Meat and Bakery.",
+     "proved": 0,
+     "kind": "period",
+     "group": 27,
+     "score": 2.78
+    },
+    {
+     "claim": "Shoppers bought 1.2% more items per basket in Q4",
+     "quote": "In Q4, comparable sales increased by 3.6% with comparable transaction growth of 1.4%. Comparable items per basket increased by 1.2%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 28,
+     "score": -6.47
+    },
+    {
+     "claim": "Fourth-quarter comparable sales were up 3.6%",
+     "quote": "In Q4, comparable sales increased by 3.6% with comparable transaction growth of 1.4%. Comparable items per basket increased by 1.2%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 28,
+     "score": -1.78
+    },
+    {
+     "claim": "Selling and marketing expenses rose 17% to RMB6,712 million for the full year 2019",
+     "quote": "Selling and marketing expenses increased by 17% to RMB6,712 million for the fourth quarter of 2019 on a quarter-on-quarter basis. The increase mainly reflected seasonally greater marketing spending on smart phone games and digital content services.",
+     "proved": 0,
+     "kind": "period",
+     "group": 29,
+     "score": 2.11
+    },
+    {
+     "claim": "Cheaper long-form video content brought down online advertising costs",
+     "quote": "Cost of revenues for Online Advertising decreased by 2% to RMB9,241 million for the fourth quarter of 2019. The decrease was primarily driven by lower content costs for our advertising-funded long form video service, partly offset by traffic acquisition costs.",
+     "proved": 1,
+     "kind": "true",
+     "group": 32,
+     "score": -3.75
+    },
+    {
+     "claim": "Online advertising costs fell because of lower traffic acquisition costs",
+     "quote": "Cost of revenues for Online Advertising decreased by 2% to RMB9,241 million for the fourth quarter of 2019. The decrease was primarily driven by lower content costs for our advertising-funded long form video service, partly offset by traffic acquisition costs.",
+     "proved": 0,
+     "kind": "cause",
+     "group": 32,
+     "score": 1.23
+    },
+    {
+     "claim": "Online advertising revenue was down 2% to RMB9,241 million",
+     "quote": "Cost of revenues for Online Advertising decreased by 2% to RMB9,241 million for the fourth quarter of 2019. The decrease was primarily driven by lower content costs for our advertising-funded long form video service, partly offset by traffic acquisition costs.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 32,
+     "score": 1.89
+    },
+    {
+     "claim": "Net income of $392 million in the fourth quarter of 2019 was below the $418 million of a year earlier",
+     "quote": "For the fourth quarter of 2019, we reported a net income of $392 million, compared to a net income of $302 million and $418 million in the prior and year-ago quarters, respectively. The fourth quarter 2019 net income represented diluted earnings per share of $0.43 compared to $0.34 in the prior quarter and $0.46 in the prior-year quarter.",
+     "proved": 1,
+     "kind": "true",
+     "group": 33,
+     "score": -1.08
+    },
+    {
+     "claim": "Diluted earnings per share rose to $0.43 from $0.46 a year earlier",
+     "quote": "For the fourth quarter of 2019, we reported a net income of $392 million, compared to a net income of $302 million and $418 million in the prior and year-ago quarters, respectively. The fourth quarter 2019 net income represented diluted earnings per share of $0.43 compared to $0.34 in the prior quarter and $0.46 in the prior-year quarter.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 33,
+     "score": 0.19
+    },
+    {
+     "claim": "The RHM scheme had liabilities of £3,495.8m",
+     "quote": "Liabilities in the combined schemes increased by £121.0m in the year to £4,667.6m. The value of liabilities associated with the RHM scheme were £3,495.8m, an increase of £65.3m while liabilities in the Premier Foods schemes were £55.7m higher at £1,171.8m.",
+     "proved": 1,
+     "kind": "true",
+     "group": 34,
+     "score": -2.52
+    },
+    {
+     "claim": "Shareholders received dividends of $12.6 million during the year",
+     "quote": "The Group has generated operating cash flows of $39.7 million, which has been used to retire external debt and fund dividends of $12.6 million during the financial year.",
+     "proved": 1,
+     "kind": "true",
+     "group": 35,
+     "score": -6.88
+    },
+    {
+     "claim": "Licence revenue in the Americas grew by $8.2 million",
+     "quote": "License revenues decreased by $9.4 million or 2.2% during the year ended June 30, 2019 as compared to the prior fiscal year. Geographically, the overall change was attributable to an increase in Americas of $8.2 million, offset by a decrease in Asia Pacific of $10.6 million and a decrease in EMEA of $7.0 million.",
+     "proved": 1,
+     "kind": "true",
+     "group": 36,
+     "score": -2.81
+    },
+    {
+     "claim": "Net finance costs increased by RMB7,613 million in 2019",
+     "quote": "Net finance costs increased by 63% to RMB7,613 million for the year ended 31 December 2019 on a year-on-year basis. The increase primarily reflected greater interest expenses resulting from higher amounts of indebtedness.",
+     "proved": 0,
+     "kind": "role",
+     "group": 37,
+     "score": 3.67
+    },
+    {
+     "claim": "Net revenues dipped 1.1% in 2019",
+     "quote": "Our 2019 net revenues decreased 1.1% compared to the prior year, primarily due to a decrease in volumes of approximately 8%, partially compensated by an increase in average selling prices of approximately 7%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 40,
+     "score": -6.12
+    },
+    {
+     "claim": "Average selling prices rose about 7% while volumes fell about 8%",
+     "quote": "Our 2019 net revenues decreased 1.1% compared to the prior year, primarily due to a decrease in volumes of approximately 8%, partially compensated by an increase in average selling prices of approximately 7%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 40,
+     "score": -2.08
+    },
+    {
+     "claim": "Volumes decreased 1.1% in 2019",
+     "quote": "Our 2019 net revenues decreased 1.1% compared to the prior year, primarily due to a decrease in volumes of approximately 8%, partially compensated by an increase in average selling prices of approximately 7%.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 40,
+     "score": 2.28
+    },
+    {
+     "claim": "Variable pay went up to €81 million in 2018/19",
+     "quote": "The variable remuneration rose from €52 million in financial year 2017/18 to €81 million in financial year 2018/19.",
+     "proved": 1,
+     "kind": "true",
+     "group": 41,
+     "score": -0.16
+    },
+    {
+     "claim": "Variable pay was €52 million in 2017/18",
+     "quote": "The variable remuneration rose from €52 million in financial year 2017/18 to €81 million in financial year 2018/19.",
+     "proved": 1,
+     "kind": "true",
+     "group": 41,
+     "score": -2.34
+    },
+    {
+     "claim": "The 2019 depreciation and amortisation charge was $153 million less than in 2018",
+     "quote": "Depreciation and amortization expense decreased $153 million, or 3.6%, during 2019 compared to 2018, driven by the change in the mix of total Verizon depreciable assets and Business's usage of those assets.",
+     "proved": 1,
+     "kind": "true",
+     "group": 42,
+     "score": -4.09
+    },
+    {
+     "claim": "It expects capital expenditure of $195.0 million to $205.0 million in 2020",
+     "quote": "Our most significant use of funds in 2020 is expected to be for: (i) interest payments on our indebtedness of between $125.0 million and $130.0 million and principal payments on debt of $18.4 million; and (ii) capital expenditures of between $195.0 million and $205.0 million.",
+     "proved": 1,
+     "kind": "true",
+     "group": 43,
+     "score": -1.93
+    },
+    {
+     "claim": "It spent between $195.0 million and $205.0 million on capital expenditure in 2020",
+     "quote": "Our most significant use of funds in 2020 is expected to be for: (i) interest payments on our indebtedness of between $125.0 million and $130.0 million and principal payments on debt of $18.4 million; and (ii) capital expenditures of between $195.0 million and $205.0 million.",
+     "proved": 0,
+     "kind": "forecast",
+     "group": 43,
+     "score": 0.76
+    },
+    {
+     "claim": "Adopting IFRS 16 helped the 2019 margin",
+     "quote": "Adjusted EBITDA margin increased to 43.8% in 2019, compared to the 43.4% achieved last year, resulting from the favourable impact of the adoption of IFRS 16 in 2019 and the flow-through of the service revenue growth, offset in part by higher low-margin product sales.",
+     "proved": 1,
+     "kind": "true",
+     "group": 44,
+     "score": -2.8
+    },
+    {
+     "claim": "Volumes hardly changed in 2018",
+     "quote": "Our 2018 net revenues increased 15.8% compared to the prior year, primarily due to increase in average selling prices of approximately 16%, while volumes remained substantially flat.",
+     "proved": 1,
+     "kind": "true",
+     "group": 46,
+     "score": -2.41
+    },
+    {
+     "claim": "IT and facilities costs made up $5.3 million of the increase in sales and marketing expenses",
+     "quote": "Sales and marketing expenses increased $17.9 million in the year ended March 31, 2019 compared to the year ended March 31, 2018, which was primarily attributable to increases in information technology and facilities costs of $5.3 million, personnel-related costs of $4.0 million.",
+     "proved": 1,
+     "kind": "true",
+     "group": 47,
+     "score": -6.5
+    },
+    {
+     "claim": "Sales and marketing expenses were $17.9 million in the year to March 31, 2019",
+     "quote": "Sales and marketing expenses increased $17.9 million in the year ended March 31, 2019 compared to the year ended March 31, 2018, which was primarily attributable to increases in information technology and facilities costs of $5.3 million, personnel-related costs of $4.0 million.",
+     "proved": 0,
+     "kind": "role",
+     "group": 47,
+     "score": 2.17
+    },
+    {
+     "claim": "Hardware sales in APAC declined in 2019",
+     "quote": "Net sales in APAC decreased 4% (increased 2% excluding the effects of fluctuating foreign currency rates), or $6.7 million, in 2019 compared to 2018. In APAC, increases in hardware and services net sales year over year were offset by a decrease in software net sales during 2019 compared to 2018.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 48,
+     "score": 2.67
+    },
+    {
+     "claim": "Current assets of about $27.1 million covered current liabilities 4.4 times",
+     "quote": "As of December 31, 2019, we had total current assets of approximately $27.1 million, compared with current liabilities of approximately $6.1 million, resulting in working capital of approximately $21.0 million and a current ratio of approximately 4.4 to 1.",
+     "proved": 1,
+     "kind": "true",
+     "group": 49,
+     "score": -3.11
+    },
+    {
+     "claim": "The 2019 income tax bill was RMB13,512 million, 7% less than the year before",
+     "quote": "Income tax expense decreased by 7% to RMB13,512 million for the year ended 31 December 2019 on a year-on-year basis. The decrease mainly reflected the entitlements of preferential tax treatments and benefits.",
+     "proved": 1,
+     "kind": "true",
+     "group": 50,
+     "score": -4.66
+    },
+    {
+     "claim": "Income tax expense fell by RMB13,512 million in 2019",
+     "quote": "Income tax expense decreased by 7% to RMB13,512 million for the year ended 31 December 2019 on a year-on-year basis. The decrease mainly reflected the entitlements of preferential tax treatments and benefits.",
+     "proved": 0,
+     "kind": "role",
+     "group": 50,
+     "score": 3.0
+    },
+    {
+     "claim": "Statutory net profit fell 19.7% to $1.29 billion",
+     "quote": "Underlying profit before tax was $2.06 billion, down 13.8 per cent on the prior year. Statutory profit after tax was $1.29 billion, a fall of 19.7 per cent.",
+     "proved": 1,
+     "kind": "true",
+     "group": 51,
+     "score": -8.44
+    },
+    {
+     "claim": "Statutory profit after tax fell 13.8%",
+     "quote": "Underlying profit before tax was $2.06 billion, down 13.8 per cent on the prior year. Statutory profit after tax was $1.29 billion, a fall of 19.7 per cent.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 51,
+     "score": 0.37
+    },
+    {
+     "claim": "Shareholders will get a final dividend of 42 cents, fully franked",
+     "quote": "The Board declared a fully franked final dividend of 42 cents per share, taking total dividends for the year to 81 cents, compared with 78 cents in FY25.",
+     "proved": 1,
+     "kind": "true",
+     "group": 52,
+     "score": -2.48
+    },
+    {
+     "claim": "The final dividend was 81 cents a share",
+     "quote": "The Board declared a fully franked final dividend of 42 cents per share, taking total dividends for the year to 81 cents, compared with 78 cents in FY25.",
+     "proved": 0,
+     "kind": "role",
+     "group": 52,
+     "score": 2.86
+    },
+    {
+     "claim": "Weaker trading in New Zealand led to the downgrade",
+     "quote": "We now expect FY27 underlying EBIT to be in the range of $410 million to $430 million, down from previous guidance of $450 million to $470 million, reflecting softer trading in New Zealand.",
+     "proved": 1,
+     "kind": "true",
+     "group": 53,
+     "score": -1.47
+    },
+    {
+     "claim": "Comparable food sales grew 4.8% for the half",
+     "quote": "Comparable food sales grew 4.8 per cent in the first eight weeks of the half, while Big W sales declined 2.1 per cent on a comparable basis.",
+     "proved": 0,
+     "kind": "period",
+     "group": 55,
+     "score": 4.91
+    },
+    {
+     "claim": "Shareholders vote on the buyback on 12 November",
+     "quote": "Subject to shareholder approval at the Annual General Meeting on 12 November, the Company intends to buy back up to $500 million of shares on market over the next 12 months.",
+     "proved": 1,
+     "kind": "true",
+     "group": 57,
+     "score": -0.35
+    }
+   ]
+  }
+ }
+}
