@@ -41,9 +41,11 @@ Nobody writes those questions and labels. Training finds them.
 
 The network starts from RoBERTa, which was trained to fill in blanked-out words across a huge amount of text. To guess the blank in "profits ____ by 5% after a poor year", it helps to know how profits, poor years and falling go together. That's **pretraining**.
 
-**Fine-tuning** then nudges the same weights towards one task, with a small step size (0.00003) so the old knowledge survives. The results table in the README shows what happens when the same network starts from random numbers instead.
+**Fine-tuning** then nudges the same weights towards one task, with a small step size (0.00003) so the old knowledge survives.
 
-This project uses the first 6 of RoBERTa's 12 layers.
+GUIDE_SCRATCH
+
+The first networks here used 6 of RoBERTa's 12 layers, which trains twice as fast. The final one uses all 12.
 
 ## 5. Why the examples come in fours
 
@@ -58,7 +60,7 @@ So each fact makes four examples:
 
 Look down a column: the same claim is right once and wrong once. Look along a row: same for the quote. Anything that reads one side only scores exactly 50%. The only way to win is to compare.
 
-Programmers will recognise XOR, a classic puzzle for simple models. It shows in the training log: the network sits at a coin toss for a few hundred steps, and then something clicks.
+Programmers will recognise XOR, a classic puzzle for simple models. It shows in the training log: the network sits at a coin toss for several hundred steps, and then something clicks.
 
 `test_every_side_appears_once_with_each_answer` in [`tests/test_data.py`](tests/test_data.py) checks this property.
 
@@ -76,7 +78,7 @@ For each batch of 32 examples ([`train.py`](quotecheck/train.py)):
 
 1. The network gives each pair a score. Above 0 leans to "proved".
 2. The loss measures how wrong it was. Being confidently wrong costs far more than being unsure. A coin toss scores 0.693, so that's the number to beat.
-3. Working backwards, calculus gives each of the network's roughly 55 million weights a direction that would have helped.
+3. Working backwards, calculus gives each of the network's roughly 97 million weights a direction that would have helped.
 4. Every weight moves a tiny step that way.
 
 ## 8. The acceptance line, and the auditor's 59
@@ -87,22 +89,24 @@ An auditor testing invoices faces the same thing. Suppose a control is only wort
 
 [`threshold.py`](quotecheck/threshold.py) does this for the network. It scores false claims from companies held back from training, then lowers the line for as long as the slips it can see still rule out a slip rate above the limit. `test_the_promise_is_kept` runs the whole thing 2,000 times on simulated data and counts how often the promise breaks.
 
-**The promise is about claims like the ones in the sample.** An audit sample from one branch says nothing about another. The README shows what happens on claims written in a different style, and it isn't flattering.
+**The promise is about claims like the ones in the sample.** An audit sample from one branch says nothing about another. On generated claims, the 5% line let 4.2% through. On naturally worded ones it let 5.8% through, and the 2% line let 4.7% through.
 
 ## 9. Questions worth being able to answer
 
 - **Why not ask a large model to do the checking?** You could, and it would probably do better. This one runs on a laptop for nothing, keeps documents on your machine, gives the same answer every time, and can be tested thousands of times. The real comparison hasn't been run yet.
 - **Why keep the number rule?** It's exact and never tires. The network is for what the rule can't see.
-- **What does "accuracy" hide?** Two different mistakes. Accepting a false claim and rejecting a true one don't cost the same.
-- **Why two exams?** One was used while making choices, so its score is flattering. The sealed one was written before any errors were read, and marked once at the end.
+- **What does "accuracy" hide?** Two different mistakes. On the sealed exam it caught 86% of false claims and accepted only 49% of true ones, and the single figure, 67%, tells you neither.
+- **Why two exams?** The practice one was used while making choices. The sealed one was written before any errors were read, and marked once at the end. The scores were 78% and 67%. Reporting only the first would have been misleading.
+- **Why is it so strict?** In training, a claim that named a different line of the accounts was nearly always false. It learned that a changed name means trouble, and real writers change names all the time. That's a flaw in the training data, not in the network.
 - **Who checked the exams?** Nobody independent. That's the biggest weakness, and section 10 starts there.
 
 ## 10. Do these yourself
 
 Roughly in order of difficulty.
 
-1. **Mark 50 claims by hand.** Open `data/sealed.jsonl`, hide the `proved` column and judge 50 yourself. Compare. Any disagreement is worth writing up, and it makes the exam yours.
-2. **Break it.** Find five claims it gets wrong with `python -m quotecheck.check`. Look for the pattern.
-3. **Change the depth.** Train with `--layers 2` and `--layers 4`. How much does each layer buy?
-4. **Teach it causes.** It was never trained on "because of X" being swapped for "in spite of X". Add that to `edits` or `OPPOSITES`, add a test, train again and see whether the `cause` row moves without hurting the others.
-5. **Compare it with Claude.** Send the sealed exam to Claude and put the two scores side by side, with the cost and the time.
+1. **Run it.** Try your own claims with `python -m quotecheck.check` and guess the answer first.
+2. **Mark 50 claims by hand.** Open `data/sealed.jsonl`, hide the `proved` column and judge 50 yourself. Compare. Any disagreement is worth writing up, and it makes the exam yours.
+3. **Break it.** Find five claims it gets wrong with `python -m quotecheck.check`. Look for the pattern.
+4. **Fix the strictness.** Write 100 more true claims that reword the quote heavily, add them to `data/natural.jsonl` and train again. You'll need a new sealed exam, because this one has now been seen.
+5. **Teach it totals.** Its weakest type is a change read as a total. Find where `size` is made in `facts.py`, make more of it, add a test and see whether the `role` row moves without hurting the others.
+6. **Compare it with Claude.** Send the sealed exam to Claude and put the two scores side by side, with the cost and the time.

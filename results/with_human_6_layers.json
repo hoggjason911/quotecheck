@@ -117,13 +117,13 @@
    },
    "model": {
     "cases": 4000,
-    "accuracy": 0.9237,
+    "accuracy": 0.924,
     "range95": [
      0.915,
      0.932
     ],
     "true_claims_accepted": [
-     1911,
+     1912,
      2000
     ],
     "false_claims_caught": [
@@ -132,7 +132,7 @@
     ],
     "right_by_kind": {
      "metric": [
-      939,
+      940,
       1004
      ],
      "wording": [
@@ -171,13 +171,13 @@
    },
    "numbers rule and model": {
     "cases": 4000,
-    "accuracy": 0.9257,
+    "accuracy": 0.926,
     "range95": [
      0.917,
      0.934
     ],
     "true_claims_accepted": [
-     1911,
+     1912,
      2000
     ],
     "false_claims_caught": [
@@ -186,7 +186,7 @@
     ],
     "right_by_kind": {
      "metric": [
-      939,
+      940,
       1004
      ],
      "wording": [
@@ -231,7 +231,7 @@
     "rate": 0.093,
     "could_be_up_to": 0.1044,
     "true_accepted": [
-     1879,
+     1880,
      2000
     ]
    },
@@ -255,7 +255,7 @@
     "rate": 0.019,
     "could_be_up_to": 0.0248,
     "true_accepted": [
-     1378,
+     1377,
      2000
     ]
    },
@@ -468,7 +468,7 @@
      "quote": "goodwill and other intangible assets revenues from corporate customers totaled $373.7 million at 2019 and $337.8 million at 2018.",
      "proved": 1,
      "kind": "forecast",
-     "score": -1.69
+     "score": -1.73
     },
     {
      "claim": "discretionary assets under management went down by $3.0 billion in the year ended june 30, 2001",
@@ -552,7 +552,7 @@
      "quote": "foodservice net sales totaled $437 million at 2005 and $480 million at 2004.",
      "proved": 1,
      "kind": "scale",
-     "score": -1.48
+     "score": -1.45
     },
     {
      "claim": "the group reported that there was a 10.0% fall in services cost",
@@ -622,7 +622,7 @@
      "quote": "operating profits declined 19% and 13% compared with 2003 and 2004, respectively.",
      "proved": 0,
      "kind": "period",
-     "score": 5.66
+     "score": 5.69
     },
     {
      "claim": "operating profits declined 19% and 13% versus 2003 and 2004, respectively",
@@ -643,7 +643,7 @@
      "quote": "endeavour drinks sales per square metre: $48.6 million in fy03 vs. $39.0 million in fy04, up by 25%. the sg&a expenses of $19 million in the year ended june 30, 2012 and $20 million in the year ended june 30, 2011, along with our contributions of less than $1.0 million in each of fiscal 2007 and 2006 to make interest and principal payments.",
      "proved": 0,
      "kind": "period",
-     "score": 2.61
+     "score": 2.62
     },
     {
      "claim": "according to the report, endeavour drinks sales per square metre was $48.6 million in fy03, compared with $39.0 million in fy04",
@@ -685,7 +685,7 @@
      "quote": "we intend to pursue resolution of this uncertainty with taxing authorities, but are unable to ascertain the outcome or timing for such resolution at this time. nonperforming assets fell $577 million from $3.5 billion at december 31, 2014 to $2.9 billion at december 31, 2013, as a result of improvements in both consumer and commercial lending. pro forma amounts include related tax effects grew $58.42 billion or 10% to $648.57 billion in fy19 compared to fy18.",
      "proved": 1,
      "kind": "period",
-     "score": -0.03
+     "score": -0.04
     },
     {
      "claim": "hill also served as the company's interim chief executive officer from april 15, 2013 until may 29, 2013",
@@ -713,7 +713,7 @@
      "quote": "the acquisition was accounted for under the purchase method. underlying interest expense for 2010 totaled $9.1 million.",
      "proved": 1,
      "kind": "metric",
-     "score": -0.45
+     "score": -0.48
     },
     {
      "claim": "international paper had interest rate swaps with a total notional amount of $150 million and maturities in 2013 (see note 14 derivatives and hedging activities on pages 70 through 74 of item 8 at december 31, 2012",
@@ -769,7 +769,7 @@
      "quote": "north american consumer packaging net sales were 34.1% above in the year ended june 30, 2002 than the year ended june 30, 2001, a rise of $93,812.",
      "proved": 1,
      "kind": "period",
-     "score": -0.55
+     "score": -0.57
     },
     {
      "claim": "stock based compensation was $260,000 less than 2018",
@@ -825,7 +825,7 @@
      "quote": "asian consumer packaging net sales totaled $830 million in 2012 compared with $855 million in 2011 and 2003.",
      "proved": 1,
      "kind": "period",
-     "score": -3.7
+     "score": -3.67
     },
     {
      "claim": "cash used in financing activities came in $8.2 billion, 9% more than the previous year",
@@ -839,7 +839,7 @@
      "quote": "2013 asian industrial packaging net sales came in $400 million, versus $400 million in 2012.",
      "proved": 0,
      "kind": "period",
-     "score": 0.77
+     "score": 0.73
     },
     {
      "claim": "the company recognized a net benefit of $2.7 million of tax-related net interest and penalties, and had $32.1 million of accrued interest and penalties as of may 29, 2016 for fiscal 2016",
@@ -923,14 +923,14 @@
      "quote": "the company does not do not expect its uncertain tax positions to change significantly over the next 12 months.",
      "proved": 0,
      "kind": "wording",
-     "score": 4.38
+     "score": 4.31
     },
     {
      "claim": "the company does not do not expect its uncertain tax positions to change significantly over the next 12 months",
      "quote": "the company does not expect its uncertain tax positions to change significantly over the next 12 months.",
      "proved": 0,
      "kind": "wording",
-     "score": 4.69
+     "score": 4.66
     },
     {
      "claim": "private equity investments carried at estimated fair value went from $1.8 billion in december 31, 2012 to $1.7 billion in december 31, 2013",
@@ -965,7 +965,7 @@
      "quote": "research and development expenses rose 42% to $17 million in fiscal 2016 from $12 million in fiscal 2015. additional analysis fund servicing fees decreased $9.4 billion to $1.2 billion in 2024, compared with $686 million in 2008.",
      "proved": 0,
      "kind": "role",
-     "score": 1.48
+     "score": 1.45
     },
     {
      "claim": "there was a decrease of $9.4 billion in additional analysis fund servicing fees",
@@ -1112,14 +1112,14 @@
      "quote": "noninterest income summary noninterest income for 2007 totaled $61.4 million, an increase of $2.6 million from 2006.",
      "proved": 0,
      "kind": "size",
-     "score": 1.07
+     "score": 1.15
     },
     {
      "claim": "the company said noninterest income summary noninterest income was $2.6 million",
      "quote": "sales volumes in 2012 increased from 2011. noninterest income summary noninterest income for 2007 totaled $2.6 million.",
      "proved": 1,
      "kind": "size",
-     "score": -2.8
+     "score": -2.36
     },
     {
      "claim": "it said discretionary assets under management came in $883.1 million, up 37.9%",
@@ -1140,21 +1140,21 @@
      "quote": "sales grew by 5.6% to $39.6 billion or 3.3% on a normalised basis.",
      "proved": 0,
      "kind": "number",
-     "score": 1.18
+     "score": 1.29
     },
     {
      "claim": "pulp sales is expected to decrease 9%",
      "quote": "management estimates that pulp net sales could decline 9% to $11.35 billion during fy26.",
      "proved": 1,
      "kind": "metric",
-     "score": -1.3
+     "score": -1.2
     },
     {
      "claim": "interest income on loans held for sale decreased by $348",
      "quote": "interest income on loans held for sale decreased by $1,336 to $348 in the year ended june 30, 2016.",
      "proved": 0,
      "kind": "role",
-     "score": 0.41
+     "score": 0.44
     },
     {
      "claim": "interest income on loans held for sale dropped by $1,336",
@@ -1217,7 +1217,7 @@
      "quote": "apjc product revenue in the apjc segment decreased by approximately $20 million from $82 million in fiscal 2015 to $62 million in fiscal 2016 primarily because performance-based awards granted in 2018 vested, whereas performance-based awards granted in 2019 did not vest because we did not meet the stretch goals required for vesting. noninterest income revenues from vas totaled $302,507 for the half year to december 2025 and $271,082 for the half year to december 2024.",
      "proved": 0,
      "kind": "role",
-     "score": 0.6
+     "score": 0.62
     },
     {
      "claim": "according to the report, there was a gain of $41.5 million in sales in apac",
@@ -1294,7 +1294,7 @@
      "quote": "profits were $3 million in 2012 compared with $3 million in 2011 and $990 million in 2010.",
      "proved": 1,
      "kind": "metric",
-     "score": -2.72
+     "score": -2.67
     },
     {
      "claim": "the company said operating profits jumped from $33.6 billion to $6.9 billion",
@@ -1350,7 +1350,7 @@
      "quote": "ebitda totaled $516.5 million in 2018 and $567.2 million in 2017.",
      "proved": 0,
      "kind": "role",
-     "score": 0.88
+     "score": 0.89
     },
     {
      "claim": "depreciation and amortization expenses slipped in 2006",
@@ -1392,7 +1392,7 @@
      "quote": "copies of these materials are also available to shareholders free of charge upon written request to shareholder relations and member services, attention ms. european cto receipts were up $144 on the prior corresponding period, at $2,063.",
      "proved": 0,
      "kind": "role",
-     "score": 1.52
+     "score": 1.56
     },
     {
      "claim": "it expects north american industr ia l packaging sales to increase by $26.4 million",
@@ -1441,14 +1441,14 @@
      "quote": "bell media revenues declined $580 or 10.4% during fiscal 2020 compared to fiscal 2021.",
      "proved": 0,
      "kind": "period",
-     "score": 2.73
+     "score": 2.72
     },
     {
      "claim": "compared with fiscal 2021, bell media revenue came down 10.4%",
      "quote": "bell media revenues decreased 10.4% or $580 to $5,013 in fiscal 2021 compared to fiscal 2020.",
      "proved": 0,
      "kind": "period",
-     "score": 1.77
+     "score": 1.73
     },
     {
      "claim": "according to the report, postretirement health care costs climbed by $8.83 billion in 2002",
@@ -1476,7 +1476,7 @@
      "quote": "sales revenues from non-space u.s. government/dod customers fell by $397.03 billion to $100.62 billion in 2013, compared to $179.0 million in fiscal 2018, primarily due to acquisitions. consumer services fees fell to $79,969 at the year ended june 30, 2010 compared with $107 billion at december 31, 2011 driven by stronger average equity markets, positive net flows and strong sales performance.",
      "proved": 0,
      "kind": "role",
-     "score": 0.66
+     "score": 0.67
     },
     {
      "claim": "according to the report, compared with the half year to december 2012, consumer services fees were up $3,116",
@@ -2451,6 +2451,702 @@
      "kind": "forecast",
      "group": 57,
      "score": 0.19
+    }
+   ]
+  },
+  "sealed": {
+   "numbers rule": {
+    "cases": 172,
+    "accuracy": 0.4942,
+    "range95": [
+     0.417,
+     0.571
+    ],
+    "true_claims_accepted": [
+     85,
+     86
+    ],
+    "false_claims_caught": [
+     0,
+     86
+    ],
+    "right_by_kind": {
+     "true": [
+      85,
+      86
+     ],
+     "period": [
+      0,
+      23
+     ],
+     "direction": [
+      0,
+      23
+     ],
+     "metric": [
+      0,
+      17
+     ],
+     "role": [
+      0,
+      14
+     ],
+     "cause": [
+      0,
+      5
+     ],
+     "scale": [
+      0,
+      2
+     ],
+     "forecast": [
+      0,
+      2
+     ]
+    }
+   },
+   "word overlap (best line for this exam)": {
+    "cases": 172,
+    "accuracy": 0.5,
+    "range95": [
+     0.423,
+     0.577
+    ],
+    "true_claims_accepted": [
+     86,
+     86
+    ],
+    "false_claims_caught": [
+     0,
+     86
+    ],
+    "right_by_kind": {
+     "true": [
+      86,
+      86
+     ],
+     "period": [
+      0,
+      23
+     ],
+     "direction": [
+      0,
+      23
+     ],
+     "metric": [
+      0,
+      17
+     ],
+     "role": [
+      0,
+      14
+     ],
+     "cause": [
+      0,
+      5
+     ],
+     "scale": [
+      0,
+      2
+     ],
+     "forecast": [
+      0,
+      2
+     ]
+    }
+   },
+   "model": {
+    "cases": 172,
+    "accuracy": 0.6686,
+    "range95": [
+     0.593,
+     0.738
+    ],
+    "true_claims_accepted": [
+     42,
+     86
+    ],
+    "false_claims_caught": [
+     73,
+     86
+    ],
+    "right_by_kind": {
+     "true": [
+      42,
+      86
+     ],
+     "period": [
+      21,
+      23
+     ],
+     "direction": [
+      20,
+      23
+     ],
+     "metric": [
+      15,
+      17
+     ],
+     "role": [
+      8,
+      14
+     ],
+     "cause": [
+      5,
+      5
+     ],
+     "scale": [
+      2,
+      2
+     ],
+     "forecast": [
+      2,
+      2
+     ]
+    }
+   },
+   "numbers rule and model": {
+    "cases": 172,
+    "accuracy": 0.6686,
+    "range95": [
+     0.593,
+     0.738
+    ],
+    "true_claims_accepted": [
+     42,
+     86
+    ],
+    "false_claims_caught": [
+     73,
+     86
+    ],
+    "right_by_kind": {
+     "true": [
+      42,
+      86
+     ],
+     "period": [
+      21,
+      23
+     ],
+     "direction": [
+      20,
+      23
+     ],
+     "metric": [
+      15,
+      17
+     ],
+     "role": [
+      8,
+      14
+     ],
+     "cause": [
+      5,
+      5
+     ],
+     "scale": [
+      2,
+      2
+     ],
+     "forecast": [
+      2,
+      2
+     ]
+    }
+   },
+   "promise of 10%": {
+    "false_accepted": [
+     9,
+     86
+    ],
+    "rate": 0.1047,
+    "could_be_up_to": 0.1755,
+    "true_accepted": [
+     35,
+     86
+    ]
+   },
+   "promise of 5%": {
+    "false_accepted": [
+     5,
+     86
+    ],
+    "rate": 0.0581,
+    "could_be_up_to": 0.1184,
+    "true_accepted": [
+     22,
+     86
+    ]
+   },
+   "promise of 2%": {
+    "false_accepted": [
+     1,
+     86
+    ],
+    "rate": 0.0116,
+    "could_be_up_to": 0.054,
+    "true_accepted": [
+     10,
+     86
+    ]
+   },
+   "wrong": [
+    {
+     "claim": "Net buybacks came to $211.3 million in 2007",
+     "quote": "our share repurchase program in 2007 was $211.3 million, net of issuances, compared to $45.7 million net repurchases in 2006 and $358.1 million in 2005.",
+     "proved": 1,
+     "kind": "true",
+     "group": 0,
+     "score": -4.5
+    },
+    {
+     "claim": "The company bought back far more stock in 2007 than in 2006",
+     "quote": "our share repurchase program in 2007 was $211.3 million, net of issuances, compared to $45.7 million net repurchases in 2006 and $358.1 million in 2005.",
+     "proved": 1,
+     "kind": "true",
+     "group": 0,
+     "score": -0.91
+    },
+    {
+     "claim": "US selling prices were on average 4.4% above their 2004 level in 2005",
+     "quote": "sales price realizations in the united states averaged 4.4% higher in 2005 than in 2004, and 4.6% higher than 2003.",
+     "proved": 1,
+     "kind": "true",
+     "group": 1,
+     "score": -5.84
+    },
+    {
+     "claim": "Average US prices in 2005 beat 2003 by 4.6%",
+     "quote": "sales price realizations in the united states averaged 4.4% higher in 2005 than in 2004, and 4.6% higher than 2003.",
+     "proved": 1,
+     "kind": "true",
+     "group": 1,
+     "score": -5.03
+    },
+    {
+     "claim": "Containerboard sales recovered to $955 million in 2006 after $895 million in 2005",
+     "quote": "containerboard net sales for 2006 were $955 million, compared with $895 million in 2005 and $950 million for 2004.",
+     "proved": 1,
+     "kind": "true",
+     "group": 2,
+     "score": -0.77
+    },
+    {
+     "claim": "In 2004, containerboard brought in $950 million",
+     "quote": "containerboard net sales for 2006 were $955 million, compared with $895 million in 2005 and $950 million for 2004.",
+     "proved": 1,
+     "kind": "true",
+     "group": 2,
+     "score": -0.94
+    },
+    {
+     "claim": "Operating cash flow eased to $2,807 million in fiscal 2019",
+     "quote": "during fiscal 2019, cash provided by operations was $2,807 million compared to $2,841 million in the same period last year.",
+     "proved": 1,
+     "kind": "true",
+     "group": 3,
+     "score": -1.26
+    },
+    {
+     "claim": "Before special items, 2014 operating profit was up 7% on 2013",
+     "quote": "excluding facility closure costs, impairment costs and other special items, operating profits in 2014 were 7% higher than in 2013 and 8% lower than in 2012.",
+     "proved": 1,
+     "kind": "true",
+     "group": 4,
+     "score": -1.62
+    },
+    {
+     "claim": "Before special items, 2014 operating profit was still 8% short of 2012",
+     "quote": "excluding facility closure costs, impairment costs and other special items, operating profits in 2014 were 7% higher than in 2013 and 8% lower than in 2012.",
+     "proved": 1,
+     "kind": "true",
+     "group": 4,
+     "score": -2.8
+    },
+    {
+     "claim": "Industrial packaging sales grew 6% in 2006",
+     "quote": "industrial packaging net sales for 2006 increased 6% compared with 2005 and 8% compared with 2004.",
+     "proved": 1,
+     "kind": "true",
+     "group": 5,
+     "score": -3.22
+    },
+    {
+     "claim": "2006 industrial packaging sales were 8% above 2004",
+     "quote": "industrial packaging net sales for 2006 increased 6% compared with 2005 and 8% compared with 2004.",
+     "proved": 1,
+     "kind": "true",
+     "group": 5,
+     "score": -1.07
+    },
+    {
+     "claim": "Swaps brought the average cost of debt down to 6.6% in 2012",
+     "quote": "during 2012, existing swaps and the amortization of deferred gains on previously terminated swaps decreased the weighted average cost of debt from 6.8% to an effective rate of 6.6%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 7,
+     "score": -3.66
+    },
+    {
+     "claim": "Without swaps, the average cost of debt would have been 6.8% in 2012",
+     "quote": "during 2012, existing swaps and the amortization of deferred gains on previously terminated swaps decreased the weighted average cost of debt from 6.8% to an effective rate of 6.6%.",
+     "proved": 1,
+     "kind": "true",
+     "group": 7,
+     "score": -4.38
+    },
+    {
+     "claim": "Expenses fell by $23 million",
+     "quote": "expenses decreased to $23 million from $115 million in 2006 and $146 million in 2005, reflecting the reduced level of operations.",
+     "proved": 0,
+     "kind": "role",
+     "group": 8,
+     "score": 2.97
+    },
+    {
+     "claim": "European consumer packaging sales have fallen two years running, to $319 million in 2015",
+     "quote": "european consumer packaging net sales in 2015 were $319 million compared with $365 million in 2014 and $380 million in 2013.",
+     "proved": 1,
+     "kind": "true",
+     "group": 9,
+     "score": -4.0
+    },
+    {
+     "claim": "European consumer packaging sales were $365 million in 2014",
+     "quote": "european consumer packaging net sales in 2015 were $319 million compared with $365 million in 2014 and $380 million in 2013.",
+     "proved": 1,
+     "kind": "true",
+     "group": 9,
+     "score": -1.12
+    },
+    {
+     "claim": "Costlier energy hurt Arizona Chemical's 2005 profit",
+     "quote": "although demand was strong for most arizona chemical product lines, operating profits in 2005 were 84% and 83% lower than in 2004 and 2003, respectively, due to higher energy costs in the u.s., and higher prices and reduced availability for crude tall oil (cto).",
+     "proved": 1,
+     "kind": "true",
+     "group": 10,
+     "score": -1.77
+    },
+    {
+     "claim": "The provision for consumer credit losses was 13% smaller than in 2011",
+     "quote": "the provision for consumer lending credit losses decreased $126 million or 13% from 2011.",
+     "proved": 1,
+     "kind": "true",
+     "group": 11,
+     "score": -2.03
+    },
+    {
+     "claim": "Ilim contributed $290 million of after-tax equity earnings in 2018",
+     "quote": "the company recorded equity earnings, net of taxes, related to ilim of $290 million in 2018, compared with earnings of $183 million in 2017, and $199 million in 2016.",
+     "proved": 1,
+     "kind": "true",
+     "group": 12,
+     "score": -1.46
+    },
+    {
+     "claim": "At the end of 2006 there was a net gain of roughly $4 million on these contracts in other comprehensive loss",
+     "quote": "approximately $4 million of net gain associated with these contracts is included in accumulated other comprehensive loss at december 31, 2006, of which $0.8 million is expected to be recognized in the consolidated statement of earnings during 2007.",
+     "proved": 1,
+     "kind": "true",
+     "group": 13,
+     "score": -0.23
+    },
+    {
+     "claim": "About $4 million of the gain on these contracts should reach earnings in 2007",
+     "quote": "approximately $4 million of net gain associated with these contracts is included in accumulated other comprehensive loss at december 31, 2006, of which $0.8 million is expected to be recognized in the consolidated statement of earnings during 2007.",
+     "proved": 0,
+     "kind": "role",
+     "group": 13,
+     "score": 0.25
+    },
+    {
+     "claim": "Government insured home loans explain most of the fall",
+     "quote": "these loans decreased $.4 billion, or 26%, from $1.5 billion at december 31, 2013 to $1.1 billion at december 31, 2014, mainly due to a decline in government insured residential real estate loans of $.3 billion.",
+     "proved": 1,
+     "kind": "true",
+     "group": 14,
+     "score": -1.22
+    },
+    {
+     "claim": "These loans stood at $1.5 billion at December 31, 2014",
+     "quote": "these loans decreased $.4 billion, or 26%, from $1.5 billion at december 31, 2013 to $1.1 billion at december 31, 2014, mainly due to a decline in government insured residential real estate loans of $.3 billion.",
+     "proved": 0,
+     "kind": "period",
+     "group": 14,
+     "score": 1.14
+    },
+    {
+     "claim": "Reported operating profit rose to $92 million in 2014 from $63 million",
+     "quote": "operating profits were $92 million ($100 million excluding sheet plant closure costs) in 2014 compared with $63 million ($110 million excluding paper machine shutdown costs) in 2013.",
+     "proved": 1,
+     "kind": "true",
+     "group": 15,
+     "score": -2.91
+    },
+    {
+     "claim": "Excluding closure and shutdown costs, operating profit improved in 2014",
+     "quote": "operating profits were $92 million ($100 million excluding sheet plant closure costs) in 2014 compared with $63 million ($110 million excluding paper machine shutdown costs) in 2013.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 15,
+     "score": 0.3
+    },
+    {
+     "claim": "Pulp sales were flat at $725 million in 2012",
+     "quote": "pulp net sales were $725 million in 2012 compared with $725 million in 2011 and $715 million in 2010.",
+     "proved": 1,
+     "kind": "true",
+     "group": 16,
+     "score": -6.47
+    },
+    {
+     "claim": "Direct auto loans account for $1.3 billion",
+     "quote": "of that total, $10.8 billion resides in the indirect auto portfolio, $1.3 billion in the direct auto portfolio, and $.3 billion in acquired or securitized portfolios.",
+     "proved": 1,
+     "kind": "true",
+     "group": 17,
+     "score": -5.28
+    },
+    {
+     "claim": "The direct auto portfolio makes up $10.8 billion of the total",
+     "quote": "of that total, $10.8 billion resides in the indirect auto portfolio, $1.3 billion in the direct auto portfolio, and $.3 billion in acquired or securitized portfolios.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 17,
+     "score": 1.69
+    },
+    {
+     "claim": "Acquired or securitised portfolios hold $1.3 billion",
+     "quote": "of that total, $10.8 billion resides in the indirect auto portfolio, $1.3 billion in the direct auto portfolio, and $.3 billion in acquired or securitized portfolios.",
+     "proved": 0,
+     "kind": "metric",
+     "group": 17,
+     "score": 2.45
+    },
+    {
+     "claim": "Net interest went up by $16 million as average debt grew",
+     "quote": "average interest bearing instruments increased $367 million, generating a $16 million increase in net interest.",
+     "proved": 1,
+     "kind": "true",
+     "group": 18,
+     "score": -4.19
+    },
+    {
+     "claim": "Net interest was $16 million",
+     "quote": "average interest bearing instruments increased $367 million, generating a $16 million increase in net interest.",
+     "proved": 0,
+     "kind": "role",
+     "group": 18,
+     "score": 1.02
+    },
+    {
+     "claim": "The average federal funds rate rose in 2009",
+     "quote": "the average federal funds rate was .16% for 2009 compared with 1.94% for 2008.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 19,
+     "score": 1.05
+    },
+    {
+     "claim": "Buying intangible assets cost $251 million",
+     "quote": "these increases were partially offset by payments for acquisitions of property, plant, and equipment of $735 million and payments for acquisitions of intangible assets of $251 million.",
+     "proved": 1,
+     "kind": "true",
+     "group": 20,
+     "score": -0.83
+    },
+    {
+     "claim": "Both consumer and commercial customers added to deposits in 2017",
+     "quote": "total deposits increased to $265.1 billion at december 31, 2017 from $257.2 billion at december 31, 2016, driven by higher consumer and commercial deposits.",
+     "proved": 1,
+     "kind": "true",
+     "group": 21,
+     "score": -0.2
+    },
+    {
+     "claim": "Capex went up from $1.4 billion in 2017 to $1.6 billion in 2018",
+     "quote": "capital spending was $1.6 billion in 2018, or 118% of depreciation and amortization, compared with $1.4 billion in 2017, or 98% of depreciation and amortization, and $1.3 billion, or 110% of depreciation and amortization in 2016.",
+     "proved": 1,
+     "kind": "true",
+     "group": 22,
+     "score": -4.38
+    },
+    {
+     "claim": "The planned 2011 pension contribution was there to satisfy ERISA rules",
+     "quote": "at december 31, 2010, the company expected to contribute approximately $30 million to $35 million to its qualified defined-benefit pension plans to meet erisa requirements in 2011.",
+     "proved": 1,
+     "kind": "true",
+     "group": 23,
+     "score": -2.45
+    },
+    {
+     "claim": "Regeneron's net loss widened in 2009",
+     "quote": "regeneron reported a net loss of $67.8 million, or $0.85 per share (basic and diluted), for the year ended december 31, 2009, compared to a net loss of $79.1 million, or $1.00 per share (basic and diluted) for 2008.",
+     "proved": 0,
+     "kind": "direction",
+     "group": 24,
+     "score": 0.15
+    },
+    {
+     "claim": "Asian consumer packaging sales passed $1 billion in 2013, up from $830 million",
+     "quote": "asian consumer packaging net sales were $1.1 billion in 2013 compared with $830 million in 2012 and $855 million in 2011.",
+     "proved": 1,
+     "kind": "true",
+     "group": 25,
+     "score": -2.23
+    },
+    {
+     "claim": "Sales rose 69% in 2009 compared with 2008",
+     "quote": "net sales for 2009 increased 16% to $8.9 billion compared with $7.7 billion in 2008, and 69% compared with $5.2 billion in 2007.",
+     "proved": 0,
+     "kind": "period",
+     "group": 26,
+     "score": 0.38
+    },
+    {
+     "claim": "Sales increased by $8.9 billion in 2009",
+     "quote": "net sales for 2009 increased 16% to $8.9 billion compared with $7.7 billion in 2008, and 69% compared with $5.2 billion in 2007.",
+     "proved": 0,
+     "kind": "role",
+     "group": 26,
+     "score": 2.44
+    },
+    {
+     "claim": "Investment income more than halved to $2.1 million in 2010",
+     "quote": "investment income decreased to $2.1 million in 2010 from $4.5 million in 2009, due primarily to lower yields on, and lower average balances of, cash and marketable securities.",
+     "proved": 1,
+     "kind": "true",
+     "group": 27,
+     "score": -5.25
+    },
+    {
+     "claim": "Investment income fell by $2.1 million in 2010",
+     "quote": "investment income decreased to $2.1 million in 2010 from $4.5 million in 2009, due primarily to lower yields on, and lower average balances of, cash and marketable securities.",
+     "proved": 0,
+     "kind": "role",
+     "group": 27,
+     "score": 2.8
+    },
+    {
+     "claim": "Loan quality improved in 2014 for consumers and businesses alike",
+     "quote": "nonperforming assets decreased $577 million from $3.5 billion at december 31, 2013 to $2.9 billion at december 31, 2014, as a result of improvements in both consumer and commercial lending.",
+     "proved": 1,
+     "kind": "true",
+     "group": 28,
+     "score": -3.0
+    },
+    {
+     "claim": "Packaging revenue shrank to $1.3 billion in 2009",
+     "quote": "revenue from packaging products was $1.3 billion in 2009 compared with $1.7 billion in 2008 and $1.5 billion in 2007.",
+     "proved": 1,
+     "kind": "true",
+     "group": 29,
+     "score": -5.09
+    },
+    {
+     "claim": "Operating profit held steady at $3 million in 2012",
+     "quote": "operating profits were $3 million in 2012 compared with $3 million in 2011 and about breakeven in 2010.",
+     "proved": 1,
+     "kind": "true",
+     "group": 31,
+     "score": -1.51
+    },
+    {
+     "claim": "The business roughly broke even in 2010",
+     "quote": "operating profits were $3 million in 2012 compared with $3 million in 2011 and about breakeven in 2010.",
+     "proved": 1,
+     "kind": "true",
+     "group": 31,
+     "score": -1.51
+    },
+    {
+     "claim": "Selling, general and administrative costs rose by a third to $5.5 billion in 2010",
+     "quote": "sg&a expense increased $1.4 billion or 33% to $5.5 billion in 2010 compared to 2009.",
+     "proved": 1,
+     "kind": "true",
+     "group": 33,
+     "score": -4.25
+    },
+    {
+     "claim": "SG&A was $1.4 billion higher in 2010 than in 2009",
+     "quote": "sg&a expense increased $1.4 billion or 33% to $5.5 billion in 2010 compared to 2009.",
+     "proved": 1,
+     "kind": "true",
+     "group": 33,
+     "score": -3.5
+    },
+    {
+     "claim": "Commercial mortgage loans held for sale swung to a $107 million gain in 2009",
+     "quote": "we recognized net gains of $107 million in 2009 on the valuation and sale of commercial mortgage loans held for sale, net of hedges, compared with losses of $197 million in 2008.",
+     "proved": 1,
+     "kind": "true",
+     "group": 34,
+     "score": -0.83
+    },
+    {
+     "claim": "Sales of printing papers and graphic supplies slid to $3.5 billion in 2012",
+     "quote": "annual sales of printing papers and graphic arts supplies and equipment totaled $3.5 billion in 2012 compared with $4.0 billion in 2011 and $4.2 billion in 2010, reflecting declining demand and the exiting of unprofitable businesses.",
+     "proved": 1,
+     "kind": "true",
+     "group": 36,
+     "score": -0.05
+    },
+    {
+     "claim": "Leaving unprofitable businesses contributed to lower printing paper sales",
+     "quote": "annual sales of printing papers and graphic arts supplies and equipment totaled $3.5 billion in 2012 compared with $4.0 billion in 2011 and $4.2 billion in 2010, reflecting declining demand and the exiting of unprofitable businesses.",
+     "proved": 1,
+     "kind": "true",
+     "group": 36,
+     "score": -0.17
+    },
+    {
+     "claim": "Fund servicing brought in $69 million more in 2008 than in 2007",
+     "quote": "fund servicing fees increased $69 million in 2008, to $904 million, compared with $835 million in 2007.",
+     "proved": 1,
+     "kind": "true",
+     "group": 37,
+     "score": -5.03
+    },
+    {
+     "claim": "Higher volumes added a net $85 million to segment earnings in 2010",
+     "quote": "segment earnings in 2010 were $122.3 million higher than in 2009 primarily due to a net $85 million impact related to the higher sales volumes and $45 million of product mix and improved manufacturing performance associated with higher production.",
+     "proved": 1,
+     "kind": "true",
+     "group": 38,
+     "score": -1.53
+    },
+    {
+     "claim": "Segment earnings were $122.3 million in 2010",
+     "quote": "segment earnings in 2010 were $122.3 million higher than in 2009 primarily due to a net $85 million impact related to the higher sales volumes and $45 million of product mix and improved manufacturing performance associated with higher production.",
+     "proved": 0,
+     "kind": "role",
+     "group": 38,
+     "score": 5.0
+    },
+    {
+     "claim": "Without the tax amnesty costs, 2014 operating profit would have been $209 million",
+     "quote": "operating profits for 2014 were $177 million ($209 million excluding costs associated with a tax amnesty program) compared with $210 million in 2013 and $163 million in 2012.",
+     "proved": 1,
+     "kind": "true",
+     "group": 39,
+     "score": -2.66
+    },
+    {
+     "claim": "European selling prices in 2005 were 1% under 2004 on average",
+     "quote": "average sales price realizations for our european operations remained relatively stable during 2005, but averaged 1% lower than in 2004, and 6% below 2003 levels.",
+     "proved": 1,
+     "kind": "true",
+     "group": 40,
+     "score": -0.85
+    },
+    {
+     "claim": "European prices averaged 6% less in 2005 than in 2003",
+     "quote": "average sales price realizations for our european operations remained relatively stable during 2005, but averaged 1% lower than in 2004, and 6% below 2003 levels.",
+     "proved": 1,
+     "kind": "true",
+     "group": 40,
+     "score": -5.78
     }
    ]
   }

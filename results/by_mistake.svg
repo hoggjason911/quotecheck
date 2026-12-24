@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" role="img" aria-label="False claims caught, by type of mistake">
+<rect width="720" height="334" fill="#fff"/>
+<text x="0" y="18" font-size="16" font-weight="600" fill="#111">False claims caught, by type of mistake</text>
+<rect x="230" y="36" width="12" height="12" fill="#111"/><text x="248" y="47" fill="#111">This model</text>
+<rect x="350" y="36" width="12" height="12" fill="#bbb"/><text x="368" y="47" fill="#111">Matching numbers</text>
+<text x="0" y="95" fill="#111">Rise and fall swapped</text>
+<rect x="230" y="74" width="347.8" height="14" fill="#111"/><text x="585.8" y="86" font-size="12" fill="#444">20 of 23</text>
+<rect x="230" y="90" width="1.5" height="14" fill="#bbb"/><text x="239.5" y="102" font-size="12" fill="#444">0 of 23</text>
+<text x="0" y="145" fill="#111">Wrong line of the accounts</text>
+<rect x="230" y="124" width="352.9" height="14" fill="#111"/><text x="590.9" y="136" font-size="12" fill="#444">15 of 17</text>
+<rect x="230" y="140" width="1.5" height="14" fill="#bbb"/><text x="239.5" y="152" font-size="12" fill="#444">0 of 17</text>
+<text x="0" y="195" fill="#111">Wrong year or quarter</text>
+<rect x="230" y="174" width="382.6" height="14" fill="#111"/><text x="620.6" y="186" font-size="12" fill="#444">22 of 23</text>
+<rect x="230" y="190" width="1.5" height="14" fill="#bbb"/><text x="239.5" y="202" font-size="12" fill="#444">0 of 23</text>
+<text x="0" y="245" fill="#111">Change read as a total</text>
+<rect x="230" y="224" width="228.6" height="14" fill="#111"/><text x="466.6" y="236" font-size="12" fill="#444">8 of 14</text>
+<rect x="230" y="240" width="1.5" height="14" fill="#bbb"/><text x="239.5" y="252" font-size="12" fill="#444">0 of 14</text>
+<text x="0" y="295" fill="#111">Wrong reason</text>
+<rect x="230" y="274" width="400.0" height="14" fill="#111"/><text x="638.0" y="286" font-size="12" fill="#444">5 of 5</text>
+<rect x="230" y="290" width="1.5" height="14" fill="#bbb"/><text x="239.5" y="302" font-size="12" fill="#444">0 of 5</text>
+</svg>

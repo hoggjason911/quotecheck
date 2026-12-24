@@ -197,7 +197,7 @@ def save(rows: list[dict], path: Path):
 if __name__ == "__main__":
     ask = argparse.ArgumentParser()
     ask.add_argument("--sources", type=Path, required=True)
-    ask.add_argument("--train", type=int, default=60_000)
+    ask.add_argument("--train", type=int, default=80_000)
     args = ask.parse_args()
     parts = collect(args.sources)
     seen = [c for c in CLAIMS if c not in HELD_OUT_CLAIMS]
